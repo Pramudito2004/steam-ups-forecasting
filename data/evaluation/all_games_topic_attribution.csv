@@ -1,0 +1,512 @@
+game,genre,topic_id,topic_name,keywords,n_reviews_total,n_recent,weight_recent,mps_long_MA,mps_short_MA,mps_forecast,mps_lower,mps_upper,delta_mps,contrib_long,contrib_short,delta_contribution,direction
+Cyberpunk_2077,Action_Adventure,0,0_cyberpunk_2077_cyberpunk 2077,"cyberpunk(88.8%), 2077(53.6%), cyberpunk 2077(50.5%)",2641,130,0.3467,3.9521,4.0548,3.9521,3.7257,4.1784,0.1027,1.37,1.4057,0.0356,UP Naik
+Cyberpunk_2077,Action_Adventure,5,5_character_johnny,"character(50.2%), johnny(37.2%)",223,12,0.032,3.5711,4.65,3.5711,2.4532,4.689,1.0789,0.1143,0.1488,0.0345,UP Naik
+Cyberpunk_2077,Action_Adventure,1,1_bug_release_launch_year,"bug(52.8%), release(25.4%), launch(24.0%), year(20.5%)",409,23,0.0613,3.8169,4.1208,3.8169,3.0923,4.5416,0.3039,0.2341,0.2527,0.0186,UP Naik
+Cyberpunk_2077,Action_Adventure,24,Topic_24,,62,5,0.0133,4.2333,3.125,4.2333,2.7698,5.6969,-1.1083,0.0564,0.0417,-0.0148,DOWN Turun
+Cyberpunk_2077,Action_Adventure,22,Topic_22,,65,8,0.0213,4.188,4.75,4.188,2.7074,5.6686,0.562,0.0893,0.1013,0.012,UP Naik
+Cyberpunk_2077,Action_Adventure,10,10_cdpr,cdpr(95.6%),135,8,0.0213,4.1065,4.625,4.1065,2.6704,5.5426,0.5185,0.0876,0.0987,0.0111,UP Naik
+Cyberpunk_2077,Action_Adventure,14,14_red_projekt_projekt red_project,"red(83.2%), projekt(53.8%), projekt red(52.9%), project(24.4%), project red(23.5",119,8,0.0213,3.986,4.5,3.986,2.6175,5.3545,0.514,0.085,0.096,0.011,UP Naik
+Cyberpunk_2077,Action_Adventure,12,12_gta_like_well_way,"gta(82.9%), like(49.6%), well(22.0%), way(20.3%), like gta(17.1%)",123,8,0.0213,3.9326,4.4167,3.9326,2.8703,4.9949,0.4841,0.0839,0.0942,0.0103,UP Naik
+Cyberpunk_2077,Action_Adventure,13,13_game_life_cry,"game(95.9%), life(23.8%), cry(12.3%)",122,7,0.0187,4.4879,5.0,4.4879,3.3213,5.6546,0.5121,0.0838,0.0933,0.0096,UP Naik
+Cyberpunk_2077,Action_Adventure,6,6_graphic_fps_setting_trace,"graphic(34.2%), fps(31.1%), setting(29.7%), trace(18.7%), rtx(16.9%), frame(15.5",219,16,0.0427,3.9241,3.7083,3.9241,3.0325,4.8158,-0.2158,0.1674,0.1582,-0.0092,DOWN Turun
+Cyberpunk_2077,Action_Adventure,26,Topic_26,,52,5,0.0133,4.3848,4.875,4.3848,3.1593,5.6103,0.4902,0.0585,0.065,0.0065,UP Naik
+Cyberpunk_2077,Action_Adventure,3,3_liberty_phantom_phantom liberty_content,"liberty(97.3%), phantom(96.0%), phantom liberty(94.4%), content(47.7%), download",373,18,0.048,4.3023,4.4292,4.3023,3.7401,4.8645,0.1268,0.2065,0.2126,0.0061,UP Naik
+Cyberpunk_2077,Action_Adventure,7,7_crash_try_fix_run,"crash(62.8%), try(34.2%), fix(33.2%), run(33.2%), issue(25.6%), save(23.6%), gam",199,8,0.0213,1.7185,1.5,1.7185,1.0488,2.3882,-0.2185,0.0367,0.032,-0.0047,DOWN Turun
+Cyberpunk_2077,Action_Adventure,11,11_quest_story_main_fun,"quest(70.5%), story(60.6%), main(40.9%), fun(34.8%), mission(34.1%), main story(",132,6,0.016,3.8929,3.625,3.8929,2.8071,4.9786,-0.2679,0.0623,0.058,-0.0043,DOWN Turun
+Cyberpunk_2077,Action_Adventure,18,Topic_18,,78,6,0.016,4.5155,4.75,4.5155,3.7453,5.2857,0.2345,0.0722,0.076,0.0038,UP Naik
+Cyberpunk_2077,Action_Adventure,9,9_lot_build,"lot(33.8%), build(33.1%)",139,8,0.0213,3.5748,3.75,3.5748,2.5765,4.5731,0.1752,0.0763,0.08,0.0037,UP Naik
+Cyberpunk_2077,Action_Adventure,16,Topic_16,,107,4,0.0107,2.3312,2.0,2.3312,1.1727,3.4897,-0.3312,0.0249,0.0213,-0.0035,DOWN Turun
+Cyberpunk_2077,Action_Adventure,25,Topic_25,,59,7,0.0187,3.0541,2.875,3.0541,2.607,3.5011,-0.1791,0.057,0.0537,-0.0033,DOWN Turun
+Cyberpunk_2077,Action_Adventure,23,Topic_23,,64,6,0.016,3.4643,3.6667,3.4643,2.1277,4.8009,0.2024,0.0554,0.0587,0.0032,UP Naik
+Cyberpunk_2077,Action_Adventure,15,15_ending_end_want,"ending(84.7%), end(41.4%), want(23.4%)",111,6,0.016,3.9439,4.125,3.9439,2.7135,5.1744,0.1811,0.0631,0.066,0.0029,UP Naik
+Cyberpunk_2077,Action_Adventure,17,17_great_combat_game play_rpg,"great(32.4%), combat(27.6%), game play(26.7%), rpg(25.7%), amazing(24.8%)",105,8,0.0213,4.6596,4.7917,4.6596,4.1616,5.1577,0.132,0.0994,0.1022,0.0028,UP Naik
+Cyberpunk_2077,Action_Adventure,4,4_night_night city,"night(97.0%), night city(96.0%)",298,21,0.056,4.4151,4.4643,4.4151,3.7739,5.0563,0.0492,0.2472,0.25,0.0028,UP Naik
+Cyberpunk_2077,Action_Adventure,19,Topic_19,,68,5,0.0133,3.3371,3.5,3.3371,2.3607,4.3135,0.1629,0.0445,0.0467,0.0022,UP Naik
+Cyberpunk_2077,Action_Adventure,21,Topic_21,,66,7,0.0187,4.0248,3.9167,4.0248,2.4593,5.5902,-0.1081,0.0751,0.0731,-0.002,DOWN Turun
+Cyberpunk_2077,Action_Adventure,20,Topic_20,,68,4,0.0107,2.1574,2.0,2.1574,0.3953,3.9195,-0.1574,0.023,0.0213,-0.0017,DOWN Turun
+Cyberpunk_2077,Action_Adventure,2,2,,391,22,0.0587,4.3316,4.3167,4.3316,3.7869,4.8763,-0.015,0.2541,0.2532,-0.0009,STABLE Stabil
+Cyberpunk_2077,Action_Adventure,8,8_witcher,witcher(99.3%),141,9,0.024,3.6763,3.7083,3.6763,2.5837,4.7689,0.032,0.0882,0.089,0.0008,UP Naik
+GTA_V,Action_Adventure,9,9_mode_story mode_online mode_mode online,"mode(69.1%), story mode(61.2%), online mode(13.5%), mode online(6.2%), mode fun(",178,11,0.0201,3.7944,2.7083,3.7944,2.9185,4.6703,-1.0861,0.0764,0.0546,-0.0219,DOWN Turun
+GTA_V,Action_Adventure,20,20_not_work_will not_load,"not(33.3%), work(18.0%), will not(17.1%), load(17.1%), update(13.5%), game will(",111,10,0.0183,1.8892,1.0833,1.8892,0.2815,3.4969,-0.8059,0.0346,0.0198,-0.0148,DOWN Turun
+GTA_V,Action_Adventure,3,3_account_launcher_support_steam,"account(40.2%), launcher(29.5%), support(25.5%), steam(24.7%), email(21.5%), acc",251,19,0.0348,1.5216,1.1,1.5216,0.8023,2.2409,-0.4216,0.053,0.0383,-0.0147,DOWN Turun
+GTA_V,Action_Adventure,6,6_mod_modder_fun mod_mod game,"mod(79.3%), modder(9.1%), fun mod(8.7%), mod game(7.2%), game mod(6.7%), modding",208,10,0.0183,3.8288,3.1458,3.8288,2.7416,4.9159,-0.6829,0.0701,0.0576,-0.0125,DOWN Turun
+GTA_V,Action_Adventure,43,Topic_43,,69,6,0.011,2.5641,3.625,2.5641,0.9016,4.2266,1.0609,0.0282,0.0398,0.0117,UP Naik
+GTA_V,Action_Adventure,16,16_hour_play hour_hour game_1000,"hour(80.8%), play hour(10.0%), hour game(9.2%), 1000(5.8%), day(5.8%), 1000 hour",120,7,0.0128,3.6532,4.5,3.6532,2.0363,5.2701,0.8468,0.0468,0.0577,0.0109,UP Naik
+GTA_V,Action_Adventure,33,Topic_33,,79,6,0.011,2.4695,1.5,2.4695,0.5389,4.4001,-0.9695,0.0271,0.0165,-0.0107,DOWN Turun
+GTA_V,Action_Adventure,25,25_fivem_play fivem_game fivem_use fivem,"fivem(85.1%), play fivem(18.8%), game fivem(6.9%), use fivem(5.0%), roleplay(5.0",101,10,0.0183,3.8921,4.4583,3.8921,2.5972,5.1869,0.5663,0.0713,0.0817,0.0104,UP Naik
+GTA_V,Action_Adventure,23,23_ngl_goood_game ngl_goood game,"ngl(12.3%), goood(7.5%), game ngl(5.7%), goood game(5.7%), goooood(1.9%), gliche",106,11,0.0201,3.8303,3.3542,3.8303,2.2173,5.4433,-0.4761,0.0772,0.0676,-0.0096,DOWN Turun
+GTA_V,Action_Adventure,15,15_shoe_store_shoe store_shop,"shoe(79.5%), store(57.6%), shoe store(56.1%), shop(12.1%), heel(7.6%), place(7.6",132,6,0.011,4.1814,5.0,4.1814,3.0158,5.3471,0.8186,0.0459,0.0549,0.009,UP Naik
+GTA_V,Action_Adventure,11,11_money_grind_mk2_oppressor,"money(30.0%), grind(23.3%), mk2(12.7%), oppressor(11.3%), get(10.0%), opressor(8",150,8,0.0147,3.3564,2.75,3.3564,2.0034,4.7094,-0.6064,0.0492,0.0403,-0.0089,DOWN Turun
+GTA_V,Action_Adventure,19,19_online_play online_game online_fun online,"online(95.5%), play online(20.5%), game online(10.7%), fun online(9.8%), online ",112,4,0.0073,3.9547,2.75,3.9547,2.7188,5.1906,-1.2047,0.029,0.0201,-0.0088,DOWN Turun
+GTA_V,Action_Adventure,26,26_nice_nice game_great game_game nice,"nice(44.0%), nice game(27.0%), great game(16.0%), game nice(8.0%), nice nice(0.0",100,10,0.0183,4.4946,4.9375,4.4946,3.8938,5.0954,0.4429,0.0823,0.0904,0.0081,UP Naik
+GTA_V,Action_Adventure,40,Topic_40,,73,6,0.011,2.2752,3.0,2.2752,0.7689,3.7814,0.7248,0.025,0.033,0.008,UP Naik
+GTA_V,Action_Adventure,22,22_enhance_legacy_well_version,"enhance(68.9%), legacy(41.5%), well(41.5%), version(31.1%), enhance version(18.9",106,7,0.0128,3.4973,2.875,3.4973,2.3294,4.6652,-0.6223,0.0448,0.0369,-0.008,DOWN Turun
+GTA_V,Action_Adventure,30,Topic_30,,90,9,0.0165,4.5236,5.0,4.5236,3.4254,5.6217,0.4764,0.0746,0.0824,0.0079,UP Naik
+GTA_V,Action_Adventure,1,1_good_cool_pretty_awesome,"good(31.2%), cool(7.0%), pretty(5.3%), awesome(3.8%), yeah(3.5%), pretty good(3.",398,31,0.0568,4.0609,4.1918,4.0609,3.5653,4.5566,0.1308,0.2306,0.238,0.0074,UP Naik
+GTA_V,Action_Adventure,27,Topic_27,,91,7,0.0128,4.3714,4.9167,4.3714,3.2732,5.4695,0.5453,0.056,0.063,0.007,UP Naik
+GTA_V,Action_Adventure,36,Topic_36,,78,7,0.0128,3.9444,4.4583,3.9444,2.8508,5.0381,0.5139,0.0506,0.0572,0.0066,UP Naik
+GTA_V,Action_Adventure,48,Topic_48,,57,7,0.0128,3.8238,4.3333,3.8238,2.169,5.4787,0.5095,0.049,0.0556,0.0065,UP Naik
+GTA_V,Action_Adventure,4,4_friend_play friend_fun friend_fun play,"friend(59.4%), play friend(24.3%), fun friend(10.0%), fun play(10.0%), friend ga",239,13,0.0238,4.2078,4.4583,4.2078,3.3298,5.0858,0.2506,0.1002,0.1062,0.006,UP Naik
+GTA_V,Action_Adventure,28,Topic_28,,91,6,0.011,4.3455,4.875,4.3455,3.3392,5.3519,0.5295,0.0478,0.0536,0.0058,UP Naik
+GTA_V,Action_Adventure,34,Topic_34,,79,7,0.0128,4.2142,4.6667,4.2142,2.9447,5.4838,0.4524,0.054,0.0598,0.0058,UP Naik
+GTA_V,Action_Adventure,42,Topic_42,,70,9,0.0165,2.9619,3.2917,2.9619,1.2924,4.6314,0.3298,0.0488,0.0543,0.0054,UP Naik
+GTA_V,Action_Adventure,14,14_people_kill_kill people_innocent,"people(29.6%), kill(28.1%), kill people(11.9%), innocent(8.1%), cop(8.1%), peopl",135,10,0.0183,3.8082,4.1042,3.8082,2.2177,5.3987,0.2959,0.0697,0.0752,0.0054,UP Naik
+GTA_V,Action_Adventure,41,Topic_41,,71,8,0.0147,3.8111,4.125,3.8111,2.1853,5.437,0.3139,0.0558,0.0604,0.0046,UP Naik
+GTA_V,Action_Adventure,18,18_rockstar_rockstar game_thank_game rockstar,"rockstar(96.5%), rockstar game(21.2%), thank(13.3%), game rockstar(11.5%), thank",113,13,0.0238,3.5784,3.7708,3.5784,1.8328,5.3239,0.1925,0.0852,0.0898,0.0046,UP Naik
+GTA_V,Action_Adventure,46,Topic_46,,65,4,0.0073,3.9196,4.5,3.9196,2.3148,5.5243,0.5804,0.0287,0.033,0.0043,UP Naik
+GTA_V,Action_Adventure,24,24_fun game_game fun_fun good_great fun,"fun game(35.6%), game fun(26.0%), fun good(2.9%), great fun(2.9%)",104,12,0.022,4.4064,4.2333,4.4064,3.7794,5.0335,-0.1731,0.0968,0.093,-0.0038,DOWN Turun
+GTA_V,Action_Adventure,32,Topic_32,,85,9,0.0165,3.647,3.875,3.647,1.8254,5.4686,0.228,0.0601,0.0639,0.0038,UP Naik
+GTA_V,Action_Adventure,38,Topic_38,,75,7,0.0128,2.2646,2.0,2.2646,0.3782,4.151,-0.2646,0.029,0.0256,-0.0034,DOWN Turun
+GTA_V,Action_Adventure,2,2_gud_gam_yee_hai,"gud(6.1%), gam(3.4%), yee(2.7%), hai(2.3%), will(1.1%), setup(0.8%), setup setup",262,13,0.0238,2.8567,3.0,2.8567,1.7021,4.0114,0.1433,0.068,0.0714,0.0034,UP Naik
+GTA_V,Action_Adventure,12,12_year_old_game year_decade,"year(43.0%), old(19.5%), game year(11.4%), decade(9.4%), 2013(7.4%), play year(6",149,11,0.0201,4.379,4.5,4.379,3.4951,5.2629,0.121,0.0882,0.0907,0.0024,UP Naik
+GTA_V,Action_Adventure,37,Topic_37,,78,4,0.0073,4.3083,4.0,4.3083,2.857,5.7597,-0.3083,0.0316,0.0293,-0.0023,DOWN Turun
+GTA_V,Action_Adventure,13,13_fun_good fun_fun like_fun love,"fun(90.5%), good fun(4.7%), fun like(2.7%), fun love(2.7%), fun fun(2.0%), fun c",148,11,0.0201,4.2712,4.375,4.2712,3.5042,5.0383,0.1038,0.0861,0.0881,0.0021,UP Naik
+GTA_V,Action_Adventure,45,Topic_45,,66,11,0.0201,4.4583,4.5625,4.4583,3.3192,5.5974,0.1042,0.0898,0.0919,0.0021,UP Naik
+GTA_V,Action_Adventure,21,21_car_drive_lot_driving,"car(55.0%), drive(28.4%), lot(8.3%), driving(7.3%), love drive(4.6%), car car(4.",109,8,0.0147,4.1027,3.9583,4.1027,2.9511,5.2544,-0.1444,0.0601,0.058,-0.0021,DOWN Turun
+GTA_V,Action_Adventure,35,Topic_35,,79,6,0.011,4.6987,4.875,4.6987,4.0391,5.3584,0.1763,0.0516,0.0536,0.0019,UP Naik
+GTA_V,Action_Adventure,29,Topic_29,,90,10,0.0183,3.2361,3.3333,3.2361,1.5686,4.9036,0.0972,0.0593,0.0611,0.0018,UP Naik
+GTA_V,Action_Adventure,10,10_game good_game amazing_game game,"game good(14.3%), game amazing(5.0%), game game(0.6%)",161,9,0.0165,4.3596,4.25,4.3596,3.5552,5.164,-0.1096,0.0719,0.0701,-0.0018,DOWN Turun
+GTA_V,Action_Adventure,17,17_story_good story_amazing_great story,"story(86.1%), good story(18.3%), amazing(13.0%), great story(11.3%), storyline(1",115,4,0.0073,4.5417,4.75,4.5417,3.9806,5.1028,0.2083,0.0333,0.0348,0.0015,UP Naik
+GTA_V,Action_Adventure,39,Topic_39,,74,9,0.0165,3.6707,3.75,3.6707,2.0902,5.2512,0.0793,0.0605,0.0618,0.0013,UP Naik
+GTA_V,Action_Adventure,0,0_gta_gta online_feel,"gta(83.3%), gta online(18.0%), feel(11.1%)",1647,100,0.1832,3.8078,3.802,3.8078,3.4351,4.1806,-0.0059,0.6974,0.6963,-0.0011,STABLE Stabil
+GTA_V,Action_Adventure,31,Topic_31,,87,8,0.0147,3.679,3.625,3.679,2.1192,5.2387,-0.054,0.0539,0.0531,-0.0008,DOWN Turun
+GTA_V,Action_Adventure,47,Topic_47,,58,6,0.011,2.6867,2.75,2.6867,1.1464,4.2269,0.0633,0.0295,0.0302,0.0007,UP Naik
+GTA_V,Action_Adventure,5,5_good game_game play_game world_video game,"good game(76.7%), game play(16.1%), game world(7.6%), video game(2.5%), world go",236,13,0.0238,4.9744,5.0,4.9744,4.7884,5.1604,0.0256,0.1184,0.119,0.0006,UP Naik
+GTA_V,Action_Adventure,44,Topic_44,,67,6,0.011,4.9643,5.0,4.9643,4.7428,5.1858,0.0357,0.0546,0.0549,0.0004,UP Naik
+GTA_V,Action_Adventure,7,7_linux_anti_anti cheat_spyware,"linux(28.5%), anti(25.1%), anti cheat(23.5%), spyware(17.9%), user(15.6%), battl",179,6,0.011,1.697,1.6667,1.697,0.5957,2.7983,-0.0304,0.0186,0.0183,-0.0003,DOWN Turun
+GTA_V,Action_Adventure,8,8_run_xbox_low_console,"run(14.5%), xbox(11.7%), low(8.9%), console(8.9%), fps(8.4%), laggy(7.3%), lapto",179,15,0.0275,3.7995,3.7917,3.7995,2.774,4.825,-0.0078,0.1044,0.1042,-0.0002,STABLE Stabil
+GTA_V,Action_Adventure,49,Topic_49,,50,6,0.011,5.0,5.0,5.0,5.0,5.0,0.0,0.0549,0.0549,0.0,STABLE Stabil
+RDR2,Action_Adventure,26,Topic_26,,66,13,0.0299,3.6956,4.85,3.6956,2.3672,5.024,1.1544,0.1104,0.1449,0.0345,UP Naik
+RDR2,Action_Adventure,1,1,,1132,55,0.1264,4.5118,4.7652,4.5118,4.1969,4.8268,0.2534,0.5705,0.6025,0.032,UP Naik
+RDR2,Action_Adventure,10,10_dead_red_red dead_dead online,"dead(89.9%), red(89.9%), red dead(88.4%), dead online(33.3%)",189,9,0.0207,3.9701,2.4583,3.9701,2.7038,5.2365,-1.5118,0.0821,0.0509,-0.0313,DOWN Turun
+RDR2,Action_Adventure,15,15_horse_shoot_get_kill,"horse(52.5%), shoot(37.4%), get(36.0%), kill(28.8%), town(19.4%), die(18.7%), ma",139,10,0.023,2.5793,3.65,2.5793,0.8637,4.2949,1.0707,0.0593,0.0839,0.0246,UP Naik
+RDR2,Action_Adventure,8,8_like_love_rid_ride,"like(36.7%), love(22.9%), rid(21.1%), ride(16.1%)",218,7,0.0161,3.6531,4.6667,3.6531,2.5265,4.7797,1.0136,0.0588,0.0751,0.0163,UP Naik
+RDR2,Action_Adventure,13,13_crash_try_work_fix,"crash(41.7%), try(31.8%), work(30.5%), fix(28.5%), not(25.8%), issue(17.9%), err",151,13,0.0299,1.8837,2.2917,1.8837,0.9443,2.823,0.408,0.0563,0.0685,0.0122,UP Naik
+RDR2,Action_Adventure,5,5_amazing_recommend,"amazing(26.3%), recommend(20.4%)",334,34,0.0782,4.6241,4.4821,4.6241,4.1065,5.1417,-0.1419,0.3614,0.3503,-0.0111,DOWN Turun
+RDR2,Action_Adventure,2,2_rdr2_rdr,"rdr2(73.7%), rdr(14.4%)",750,43,0.0989,4.1523,4.0407,4.1523,3.6927,4.612,-0.1117,0.4105,0.3994,-0.011,DOWN Turun
+RDR2,Action_Adventure,20,20_gta_well_well gta,"gta(85.7%), well(26.7%), well gta(10.5%)",105,5,0.0115,3.9054,3.0,3.9054,2.5067,5.3041,-0.9054,0.0449,0.0345,-0.0104,DOWN Turun
+RDR2,Action_Adventure,6,6_rockstar_account_email_steam,"rockstar(81.0%), account(73.1%), email(51.7%), steam(44.8%), support(37.2%), roc",290,15,0.0345,1.2146,1.5,1.2146,0.8045,1.6248,0.2854,0.0419,0.0517,0.0098,UP Naik
+RDR2,Action_Adventure,27,Topic_27,,61,7,0.0161,4.4744,4.0,4.4744,3.0974,5.8513,-0.4744,0.072,0.0644,-0.0076,DOWN Turun
+RDR2,Action_Adventure,4,4_online_mode_player_online mode,"online(82.0%), mode(37.8%), player(25.4%), online mode(22.1%), story mode(20.7%)",362,17,0.0391,2.8895,3.075,2.8895,2.0198,3.7593,0.1855,0.1129,0.1202,0.0072,UP Naik
+RDR2,Action_Adventure,14,14_control_button_controller_keyboard,"control(62.6%), button(25.9%), controller(23.0%), keyboard(20.9%), key(16.5%), t",139,11,0.0253,2.489,2.2292,2.489,1.0701,3.908,-0.2599,0.0629,0.0564,-0.0066,DOWN Turun
+RDR2,Action_Adventure,12,12_morgan_arthur morgan_character,"morgan(97.6%), arthur morgan(92.3%), character(49.4%)",168,9,0.0207,4.7215,4.5,4.7215,4.1551,5.2879,-0.2215,0.0977,0.0931,-0.0046,DOWN Turun
+RDR2,Action_Adventure,24,Topic_24,,89,8,0.0184,2.8774,2.625,2.8774,1.0605,4.6943,-0.2524,0.0529,0.0483,-0.0046,DOWN Turun
+RDR2,Action_Adventure,0,0_redemption_dead redemption_feel,"redemption(92.7%), dead redemption(92.1%), feel(58.7%)",1136,65,0.1494,4.3437,4.3736,4.3437,4.0345,4.6529,0.0299,0.6491,0.6535,0.0045,UP Naik
+RDR2,Action_Adventure,23,Topic_23,,93,12,0.0276,4.5139,4.3542,4.5139,3.3159,5.7119,-0.1597,0.1245,0.1201,-0.0044,DOWN Turun
+RDR2,Action_Adventure,3,3,,384,23,0.0529,4.4,4.325,4.4,3.8057,4.9944,-0.075,0.2326,0.2287,-0.004,DOWN Turun
+RDR2,Action_Adventure,21,Topic_21,,99,6,0.0138,3.2333,3.0,3.2333,2.6466,3.82,-0.2333,0.0446,0.0414,-0.0032,DOWN Turun
+RDR2,Action_Adventure,25,Topic_25,,70,6,0.0138,4.443,4.625,4.443,3.1455,5.7404,0.182,0.0613,0.0638,0.0025,UP Naik
+RDR2,Action_Adventure,17,17_cowboy_cowboy game_cool,"cowboy(96.0%), cowboy game(22.2%), cool(4.8%)",126,11,0.0253,4.2173,4.125,4.2173,3.0037,5.431,-0.0923,0.1066,0.1043,-0.0023,DOWN Turun
+RDR2,Action_Adventure,11,11_chapter_think_start_snow,"chapter(66.3%), think(18.3%), start(14.9%), snow(12.0%), game chapter(9.1%)",175,7,0.0161,4.1198,4.25,4.1198,3.2718,4.9678,0.1302,0.0663,0.0684,0.0021,UP Naik
+RDR2,Action_Adventure,9,9_arthur,arthur(96.5%),199,10,0.023,4.2985,4.375,4.2985,3.4415,5.1556,0.0765,0.0988,0.1006,0.0018,UP Naik
+RDR2,Action_Adventure,19,19_hacker_server,"hacker(36.8%), server(18.8%)",117,6,0.0138,2.2547,2.375,2.2547,0.7827,3.7267,0.1203,0.0311,0.0328,0.0017,UP Naik
+RDR2,Action_Adventure,18,18_west_western_wild_wild west,"west(47.2%), western(41.6%), wild(34.4%), wild west(33.6%), outlaw(16.8%)",125,9,0.0207,4.4743,4.55,4.4743,3.5868,5.3619,0.0757,0.0926,0.0941,0.0016,UP Naik
+RDR2,Action_Adventure,22,Topic_22,,94,4,0.0092,1.9008,1.75,1.9008,0.6807,3.1209,-0.1508,0.0175,0.0161,-0.0014,DOWN Turun
+RDR2,Action_Adventure,7,7_launcher_rockstar launcher_rockstar game_launch,"launcher(82.1%), rockstar launcher(43.4%), rockstar game(20.4%), launch(18.6%), ",274,11,0.0253,1.5537,1.6042,1.5537,0.8066,2.3007,0.0505,0.0393,0.0406,0.0013,UP Naik
+RDR2,Action_Adventure,16,16_world_open_open world_story,"world(97.8%), open(97.1%), open world(94.9%), story(60.3%), world game(37.5%), g",136,9,0.0207,4.5089,4.5,4.5089,3.8136,5.2042,-0.0089,0.0933,0.0931,-0.0002,STABLE Stabil
+apex,FPS,4,4_server_lag_ping_issue,"server(79.3%), lag(18.3%), ping(13.4%), issue(10.6%), game server(8.5%), fix ser",246,19,0.0316,2.121,1.4542,2.121,1.1617,3.0803,-0.6668,0.0671,0.046,-0.0211,DOWN Turun
+apex,FPS,41,Topic_41,,50,9,0.015,2.9839,1.675,2.9839,1.2186,4.7492,-1.3089,0.0447,0.0251,-0.0196,DOWN Turun
+apex,FPS,13,13_rank_diamond_pred_system,"rank(72.2%), diamond(16.1%), pred(15.0%), system(15.0%), play rank(10.6%), rank ",180,14,0.0233,2.3976,3.2188,2.3976,0.9007,3.8946,0.8211,0.0559,0.075,0.0191,UP Naik
+apex,FPS,39,Topic_39,,54,8,0.0133,3.3126,4.6667,3.3126,1.7633,4.862,1.354,0.0441,0.0621,0.018,UP Naik
+apex,FPS,5,5_hour_console_hour console_ps4,"hour(64.8%), console(20.3%), hour console(8.9%), ps4(8.9%), hour game(8.1%), 100",236,18,0.03,2.8097,3.3917,2.8097,1.3907,4.2286,0.582,0.0842,0.1016,0.0174,UP Naik
+apex,FPS,17,17_skin_new_cosmetic_update,"skin(75.4%), new(33.9%), cosmetic(28.0%), update(19.5%), event(15.3%)",118,17,0.0283,2.403,1.8,2.403,0.9369,3.8691,-0.603,0.068,0.0509,-0.0171,DOWN Turun
+apex,FPS,8,8_cheater_game cheater_cheating_cheater game,"cheater(75.4%), game cheater(11.1%), cheating(9.2%), cheater game(7.7%)",207,17,0.0283,2.3733,2.9661,2.3733,1.334,3.4125,0.5928,0.0671,0.0839,0.0168,UP Naik
+apex,FPS,11,11_shooter_gun_shoot_person,"shooter(35.2%), gun(33.7%), shoot(14.0%), person(9.3%), shooter game(8.3%), pers",193,20,0.0333,3.908,3.4071,3.908,2.868,4.9481,-0.5009,0.1301,0.1134,-0.0167,DOWN Turun
+apex,FPS,12,12_mental_depression_cancer_disorder,"mental(16.7%), depression(11.3%), cancer(7.0%), disorder(1.6%), crazy(1.1%), syn",186,12,0.02,2.6224,3.3,2.6224,1.2974,3.9475,0.6776,0.0524,0.0659,0.0135,UP Naik
+apex,FPS,23,23_gay_touch_rap_virgin,"gay(21.7%), touch(12.3%), rap(8.5%), virgin(4.7%), sex(4.7%), gang(3.8%), woman(",106,11,0.0183,3.0167,2.4167,3.0167,1.2525,4.7808,-0.6,0.0552,0.0442,-0.011,DOWN Turun
+apex,FPS,14,14_linux_support_linux support_remove,"linux(86.2%), support(44.1%), linux support(23.0%), remove(19.1%), user(15.1%), ",152,12,0.02,1.4695,1.0,1.4695,0.6711,2.2679,-0.4695,0.0293,0.02,-0.0094,DOWN Turun
+apex,FPS,35,Topic_35,,73,6,0.01,2.182,1.25,2.182,0.883,3.4811,-0.932,0.0218,0.0125,-0.0093,DOWN Turun
+apex,FPS,3,3_year_season_come_2020,"year(21.8%), season(21.4%), come(16.1%), 2020(6.5%)",248,23,0.0383,3.6109,3.8229,3.6109,2.7351,4.4868,0.212,0.1382,0.1463,0.0081,UP Naik
+apex,FPS,26,Topic_26,,95,11,0.0183,3.052,3.4875,3.052,1.3334,4.7706,0.4355,0.0559,0.0638,0.008,UP Naik
+apex,FPS,6,6_crash_fix_game crash_screen,"crash(39.4%), fix(20.2%), game crash(14.7%), screen(13.3%), loading(11.9%), load",218,9,0.015,1.6966,2.2083,1.6966,0.715,2.6781,0.5117,0.0254,0.0331,0.0077,UP Naik
+apex,FPS,20,20_bad_bad game_suck_game bad,"bad(61.5%), bad game(33.9%), suck(18.3%), game bad(15.6%), game suck(14.7%), gam",109,6,0.01,1.7917,2.5,1.7917,0.6205,2.9628,0.7083,0.0179,0.025,0.0071,UP Naik
+apex,FPS,22,22_battle_royal_battle royal_royal game,"battle(95.3%), royal(94.4%), battle royal(93.5%), royal game(27.1%), good battle",107,6,0.01,3.9497,3.25,3.9497,2.5974,5.3019,-0.6997,0.0394,0.0324,-0.007,DOWN Turun
+apex,FPS,21,21_hate_hate game_play game_life,"hate(63.3%), hate game(28.4%), play game(26.6%), life(19.3%), game hate(10.1%), ",109,10,0.0166,2.3374,2.75,2.3374,1.0566,3.6182,0.4126,0.0389,0.0458,0.0069,UP Naik
+apex,FPS,34,Topic_34,,75,10,0.0166,3.7154,3.375,3.7154,2.5253,4.9055,-0.3404,0.0618,0.0562,-0.0057,DOWN Turun
+apex,FPS,0,0_apex_legend_apex legend_feel,"apex(87.1%), legend(49.0%), apex legend(36.2%), feel(22.3%)",938,94,0.1564,3.2962,3.3319,3.2962,2.7381,3.8543,0.0357,0.5155,0.5211,0.0056,UP Naik
+apex,FPS,36,Topic_36,,69,10,0.0166,3.9476,3.625,3.9476,2.576,5.3193,-0.3226,0.0657,0.0603,-0.0054,DOWN Turun
+apex,FPS,38,Topic_38,,57,5,0.0083,1.3611,2.0,1.3611,0.4091,2.3131,0.6389,0.0113,0.0166,0.0053,UP Naik
+apex,FPS,19,19_make_want_make want_game make,"make(41.8%), want(40.9%), make want(22.7%), game make(22.7%), wanna(19.1%), kill",110,16,0.0266,3.4521,3.2708,3.4521,1.7741,5.13,-0.1812,0.0919,0.0871,-0.0048,DOWN Turun
+apex,FPS,37,Topic_37,,63,5,0.0083,2.5676,2.0,2.5676,0.6289,4.5062,-0.5676,0.0214,0.0166,-0.0047,DOWN Turun
+apex,FPS,32,Topic_32,,77,10,0.0166,2.5099,2.75,2.5099,1.0349,3.985,0.2401,0.0418,0.0458,0.004,UP Naik
+apex,FPS,16,16_sweat_sweaty_sweat game_game sweaty,"sweat(52.4%), sweaty(42.7%), sweat game(7.0%), game sweaty(6.3%), shower(5.6%), ",143,7,0.0116,2.4787,2.1667,2.4787,1.2075,3.7499,-0.3121,0.0289,0.0252,-0.0036,DOWN Turun
+apex,FPS,2,2_titanfall_titan_fall_titan fall,"titanfall(84.3%), titan(12.1%), fall(11.2%), titan fall(8.3%), universe(6.2%), t",338,41,0.0682,2.229,2.1781,2.229,1.2959,3.1621,-0.0509,0.1521,0.1486,-0.0035,DOWN Turun
+apex,FPS,18,18_cheat_anti cheat_anti_error,"cheat(56.9%), anti cheat(50.9%), anti(50.9%), error(30.2%), integrity(19.0%), to",116,8,0.0133,1.3914,1.125,1.3914,0.2522,2.5306,-0.2664,0.0185,0.015,-0.0035,DOWN Turun
+apex,FPS,25,Topic_25,,98,9,0.015,3.8817,4.0833,3.8817,3.08,4.6834,0.2017,0.0581,0.0611,0.003,UP Naik
+apex,FPS,29,Topic_29,,85,11,0.0183,4.1868,4.3417,4.1868,2.8106,5.5631,0.1548,0.0766,0.0795,0.0028,UP Naik
+apex,FPS,9,9_ban_get_get ban_reason,"ban(86.0%), get(47.5%), get ban(26.5%), reason(20.5%), ban reason(11.0%), hack(1",200,14,0.0233,1.3652,1.25,1.3652,0.5848,2.1457,-0.1152,0.0318,0.0291,-0.0027,DOWN Turun
+apex,FPS,31,Topic_31,,82,12,0.02,1.528,1.3958,1.528,0.3855,2.6706,-0.1322,0.0305,0.0279,-0.0026,DOWN Turun
+apex,FPS,15,15_heirloom_coin_buy_get heirloom,"heirloom(69.4%), coin(17.0%), buy(16.3%), get heirloom(13.6%), pack(12.2%), apex",147,11,0.0183,2.8205,2.95,2.8205,1.1437,4.4973,0.1295,0.0516,0.054,0.0024,UP Naik
+apex,FPS,33,Topic_33,,75,8,0.0133,2.0329,2.2083,2.0329,0.7778,3.288,0.1754,0.0271,0.0294,0.0023,UP Naik
+apex,FPS,27,Topic_27,,94,7,0.0116,3.6607,3.5,3.6607,1.7897,5.5318,-0.1607,0.0426,0.0408,-0.0019,DOWN Turun
+apex,FPS,40,Topic_40,,52,6,0.01,3.0938,3.25,3.0938,1.2198,4.9677,0.1562,0.0309,0.0324,0.0016,UP Naik
+apex,FPS,7,7_royale_battle royale_royale game,"royale(97.2%), battle royale(95.7%), royale game(27.0%)",211,19,0.0316,4.0212,3.9771,4.0212,2.8429,5.1996,-0.0442,0.1271,0.1257,-0.0014,DOWN Turun
+apex,FPS,1,1_respawn_money_time_developer,"respawn(17.2%), money(17.2%), time(15.2%), developer(10.3%), company(9.5%), care",349,28,0.0466,1.9593,1.9333,1.9593,1.1453,2.7732,-0.0259,0.0913,0.0901,-0.0012,DOWN Turun
+apex,FPS,10,10_matchmaking_base_level_skill base,"matchmaking(68.2%), base(17.9%), level(17.4%), skill base(14.9%)",195,16,0.0266,2.3547,2.3833,2.3547,1.3827,3.3266,0.0287,0.0627,0.0634,0.0008,UP Naik
+apex,FPS,24,24_fortnite_well_like_cod,"fortnite(54.9%), well(26.5%), like(26.5%), cod(24.5%), warzone(12.7%), ttk(10.8%",102,10,0.0166,3.0975,3.0833,3.0975,1.5936,4.6013,-0.0141,0.0515,0.0513,-0.0002,STABLE Stabil
+apex,FPS,28,Topic_28,,92,7,0.0116,3.4942,3.5,3.4942,2.4926,4.4958,0.0058,0.0407,0.0408,0.0001,STABLE Stabil
+apex,FPS,30,Topic_30,,83,9,0.015,4.4935,4.5,4.4935,3.5564,5.4306,0.0065,0.0673,0.0674,0.0001,STABLE Stabil
+cs2,FPS,0,0_game_play_like_cheater,"game(82.1%), play(50.1%), like(30.7%), cheater(30.5%), valve(23.5%), time(22.7%)",9950,861,0.9908,2.4979,2.4334,2.4979,2.2762,2.7196,-0.0645,2.4749,2.411,-0.0639,DOWN Turun
+cs2,FPS,1,Topic_1,,50,8,0.0092,2.8556,3.0,2.8556,2.1839,3.5272,0.1444,0.0263,0.0276,0.0013,UP Naik
+pubg,FPS,11,11_shooter_gun_shooter game_shooting,"shooter(35.8%), gun(26.9%), shooter game(11.9%), shooting(9.5%), weapon(9.5%), g",201,15,0.0273,4.1457,4.75,4.1457,3.3165,4.9749,0.6043,0.1131,0.1295,0.0165,UP Naik
+pubg,FPS,7,7_year_old_come_game fun,"year(25.9%), old(14.2%), come(9.5%), game fun(5.6%), 2017(4.7%)",232,14,0.0255,3.7524,3.125,3.7524,2.8378,4.667,-0.6274,0.0955,0.0795,-0.016,DOWN Turun
+pubg,FPS,6,6_royale_battle royale_royale game,"royale(91.6%), battle royale(88.4%), royale game(23.1%)",251,26,0.0473,4.0703,3.7798,4.0703,3.1949,4.9457,-0.2905,0.1924,0.1787,-0.0137,DOWN Turun
+pubg,FPS,18,18_loot_die_minute_drop,"loot(36.0%), die(28.7%), minute(22.1%), drop(17.6%), kill(13.2%), car(11.0%), lo",136,7,0.0127,2.447,3.4167,2.447,0.696,4.198,0.9697,0.0311,0.0435,0.0123,UP Naik
+pubg,FPS,5,5_good_cool_alright_okay,"good(27.8%), cool(6.8%), alright(3.4%), okay(3.1%), guess(3.1%), yes(3.1%), yeah",295,18,0.0327,3.7996,4.1161,3.7996,3.0332,4.566,0.3165,0.1244,0.1347,0.0104,UP Naik
+pubg,FPS,9,9_game cheater_cheater game_cheater good,"game cheater(23.7%), cheater game(12.3%), cheater good(1.4%)",211,10,0.0182,2.8845,3.45,2.8845,1.8237,3.9454,0.5655,0.0524,0.0627,0.0103,UP Naik
+pubg,FPS,36,Topic_36,,77,8,0.0145,3.3141,2.625,3.3141,1.6644,4.9638,-0.6891,0.0482,0.0382,-0.01,DOWN Turun
+pubg,FPS,2,2_love_nice_love game_nice game,"love(16.7%), nice(13.6%), love game(9.7%), nice game(9.4%), game love(3.0%)",330,24,0.0436,4.5283,4.75,4.5283,4.0777,4.979,0.2217,0.1976,0.2073,0.0097,UP Naik
+pubg,FPS,20,20_cheater_cheat_lot_lot cheater,"cheater(79.1%), cheat(8.5%), lot(6.2%), lot cheater(5.4%), fix(5.4%), cheater ch",129,10,0.0182,2.1189,1.5833,2.1189,0.6262,3.6116,-0.5356,0.0385,0.0288,-0.0097,DOWN Turun
+pubg,FPS,22,22_bot_game bot_lobby_lot bot,"bot(79.2%), game bot(9.6%), lobby(8.8%), lot bot(4.0%), bot game(2.4%), bot fun(",125,9,0.0164,2.7012,3.25,2.7012,1.3817,4.0207,0.5488,0.0442,0.0532,0.009,UP Naik
+pubg,FPS,26,26_addictive_addict_stress_addiction,"addictive(18.3%), addict(15.4%), stress(11.5%), addiction(5.8%), cancer(4.8%), l",104,8,0.0145,3.4894,4.0833,3.4894,2.0285,4.9503,0.5939,0.0508,0.0594,0.0086,UP Naik
+pubg,FPS,15,15_chinese_china_asian_people,"chinese(60.0%), china(15.5%), asian(13.5%), people(12.3%), chinese player(5.8%),",155,10,0.0182,2.4378,2.9,2.4378,0.9425,3.9331,0.4622,0.0443,0.0527,0.0084,UP Naik
+pubg,FPS,27,27_realistic_graphic_realistic game_game realistic,"realistic(56.9%), graphic(32.4%), realistic game(9.8%), game realistic(6.9%), go",102,11,0.02,4.5185,4.875,4.5185,3.7912,5.2458,0.3565,0.0904,0.0975,0.0071,UP Naik
+pubg,FPS,14,14_hacker_hack_game hacker_hacker game,"hacker(77.1%), hack(20.4%), game hacker(10.8%), hacker game(5.1%), hacker fun(3.",157,9,0.0164,2.2625,1.8333,2.2625,1.0472,3.4777,-0.4291,0.037,0.03,-0.007,DOWN Turun
+pubg,FPS,0,0_pubg_feel_experience,"pubg(93.1%), feel(22.4%), experience(18.1%)",756,51,0.0927,3.508,3.5821,3.508,3.0039,4.0122,0.0741,0.3253,0.3322,0.0069,UP Naik
+pubg,FPS,1,1_gud_hay_veri_goood,"gud(5.1%), hay(4.2%), veri(2.0%), goood(2.0%), game hay(2.0%), gud game(1.1%), l",354,31,0.0564,3.176,3.2812,3.176,2.2427,4.1092,0.1053,0.179,0.1849,0.0059,UP Naik
+pubg,FPS,16,16_play_bad_not_hate,"play(48.3%), bad(17.2%), not(17.2%), hate(13.9%), not play(13.2%), suck(13.2%), ",151,14,0.0255,2.3631,2.5833,2.3631,0.9357,3.7905,0.2202,0.0602,0.0658,0.0056,UP Naik
+pubg,FPS,25,25_friend_play friend_fun play_fun friend,"friend(80.2%), play friend(37.7%), fun play(17.0%), fun friend(13.2%), good time",106,10,0.0182,4.219,3.9333,4.219,3.4801,4.9579,-0.2857,0.0767,0.0715,-0.0052,DOWN Turun
+pubg,FPS,12,12_battle_royal_battle royal_royal game,"battle(62.2%), royal(58.5%), battle royal(54.8%), royal game(25.0%), good battle",188,13,0.0236,4.2636,4.0536,4.2636,3.0741,5.453,-0.21,0.1008,0.0958,-0.005,DOWN Turun
+pubg,FPS,41,Topic_41,,57,9,0.0164,3.0262,3.3125,3.0262,1.2593,4.7931,0.2863,0.0495,0.0542,0.0047,UP Naik
+pubg,FPS,38,Topic_38,,65,9,0.0164,2.1529,2.425,2.1529,0.5886,3.7173,0.2721,0.0352,0.0397,0.0045,UP Naik
+pubg,FPS,8,8_matchmaking_level_match_500,"matchmaking(29.1%), level(26.5%), match(24.7%), 500(21.5%), lvl(14.3%), sweat(13",223,22,0.04,2.8171,2.9292,2.8171,1.4212,4.213,0.1121,0.1127,0.1172,0.0045,UP Naik
+pubg,FPS,33,Topic_33,,88,9,0.0164,3.7747,4.0417,3.7747,2.5474,5.002,0.267,0.0618,0.0661,0.0044,UP Naik
+pubg,FPS,21,Topic_21,,128,10,0.0182,1.7652,2.0,1.7652,0.6981,2.8324,0.2348,0.0321,0.0364,0.0043,UP Naik
+pubg,FPS,19,19_mobile_version_controller_console,"mobile(38.9%), version(22.1%), controller(19.8%), console(16.8%), mobile version",131,6,0.0109,3.2516,2.875,3.2516,1.8124,4.6907,-0.3766,0.0355,0.0314,-0.0041,DOWN Turun
+pubg,FPS,13,13_optimize_optimization_low_fps,"optimize(26.2%), optimization(22.0%), low(14.0%), fps(11.0%), cpu(9.8%), spec(7.",164,12,0.0218,2.2604,2.4375,2.2604,1.1717,3.3491,0.1771,0.0493,0.0532,0.0039,UP Naik
+pubg,FPS,37,Topic_37,,71,11,0.02,3.1539,2.975,3.1539,1.9823,4.3255,-0.1789,0.0631,0.0595,-0.0036,DOWN Turun
+pubg,FPS,35,Topic_35,,85,6,0.0109,1.7888,1.5,1.7888,0.5461,3.0315,-0.2888,0.0195,0.0164,-0.0032,DOWN Turun
+pubg,FPS,23,23_free_free play_money_game free,"free(61.3%), free play(14.5%), money(13.7%), game free(11.3%), pay game(8.1%), f",124,12,0.0218,2.881,3.0,2.881,1.2082,4.5537,0.119,0.0629,0.0655,0.0026,UP Naik
+pubg,FPS,32,Topic_32,,90,6,0.0109,3.7758,4.0,3.7758,2.3621,5.1895,0.2242,0.0412,0.0436,0.0024,UP Naik
+pubg,FPS,3,3_ban_get_get ban_reason,"ban(92.1%), get(41.0%), get ban(25.9%), reason(19.7%), ban reason(13.1%), report",305,14,0.0255,1.4219,1.3333,1.4219,0.7099,2.1338,-0.0886,0.0362,0.0339,-0.0023,DOWN Turun
+pubg,FPS,44,Topic_44,,50,6,0.0109,4.303,4.5,4.303,2.9449,5.6612,0.197,0.0469,0.0491,0.0021,UP Naik
+pubg,FPS,40,Topic_40,,58,6,0.0109,1.1824,1.0,1.1824,0.2445,2.1204,-0.1824,0.0129,0.0109,-0.002,DOWN Turun
+pubg,FPS,39,Topic_39,,59,5,0.0091,3.4125,3.625,3.4125,1.9552,4.8698,0.2125,0.031,0.033,0.0019,UP Naik
+pubg,FPS,10,10_server_lag_ping_connection,"server(44.4%), lag(28.8%), ping(23.9%), connection(9.3%), network(7.8%), laggy(7",205,15,0.0273,2.1514,2.0952,2.1514,1.0006,3.3022,-0.0562,0.0587,0.0571,-0.0015,DOWN Turun
+pubg,FPS,28,Topic_28,,99,10,0.0182,4.9239,5.0,4.9239,4.5594,5.2885,0.0761,0.0895,0.0909,0.0014,UP Naik
+pubg,FPS,17,17_skin_gay_aespa_korean,"skin(47.7%), gay(10.6%), aespa(7.9%), korean(6.6%), cosmetic(6.6%), spend(5.3%),",151,6,0.0109,2.8738,3.0,2.8738,1.5101,4.2375,0.1262,0.0314,0.0327,0.0014,UP Naik
+pubg,FPS,4,4_crash_game crash_time_screen,"crash(44.3%), game crash(15.1%), time(14.8%), screen(12.4%), start(10.1%), load(",298,24,0.0436,1.5098,1.5397,1.5098,0.8801,2.1395,0.0299,0.0659,0.0672,0.0013,UP Naik
+pubg,FPS,31,Topic_31,,91,5,0.0091,4.4957,4.625,4.4957,3.4844,5.5069,0.1293,0.0409,0.042,0.0012,UP Naik
+pubg,FPS,34,Topic_34,,88,6,0.0109,2.839,2.75,2.839,1.3303,4.3478,-0.089,0.031,0.03,-0.001,DOWN Turun
+pubg,FPS,30,Topic_30,,94,8,0.0145,2.4982,2.4375,2.4982,0.8683,4.1282,-0.0607,0.0363,0.0355,-0.0009,DOWN Turun
+pubg,FPS,42,Topic_42,,56,6,0.0109,3.8032,3.75,3.8032,2.3799,5.2266,-0.0532,0.0415,0.0409,-0.0006,DOWN Turun
+pubg,FPS,43,Topic_43,,56,7,0.0127,2.3559,2.375,2.3559,0.6958,4.0159,0.0191,0.03,0.0302,0.0002,STABLE Stabil
+pubg,FPS,29,Topic_29,,97,14,0.0255,4.1212,4.125,4.1212,3.312,4.9304,0.0038,0.1049,0.105,0.0001,STABLE Stabil
+pubg,FPS,24,24_game play_fun game_game friend_friend game,"game play(28.1%), fun game(16.7%), game friend(10.5%), friend game(0.9%)",114,8,0.0145,4.1595,4.15,4.1595,3.2528,5.0662,-0.0095,0.0605,0.0604,-0.0001,STABLE Stabil
+BG3,RPG,8,8_hour_finish_hour game,"hour(67.1%), finish(18.8%), hour game(14.1%)",277,18,0.0459,3.9529,3.2625,3.9529,2.9653,4.9404,-0.6904,0.1815,0.1498,-0.0317,DOWN Turun
+BG3,RPG,9,9_fix_save_work_bug,"fix(29.7%), save(25.4%), work(25.4%), bug(24.2%), crash(23.8%), issue(22.3%)",256,14,0.0357,2.2813,2.9167,2.2813,1.0464,3.5161,0.6354,0.0815,0.1042,0.0227,UP Naik
+BG3,RPG,1,1_bg3,bg3(86.8%),630,31,0.0791,4.192,3.9702,4.192,3.6107,4.7733,-0.2218,0.3315,0.314,-0.0175,DOWN Turun
+BG3,RPG,3,3_larian studio_thank,"larian studio(22.3%), thank(14.3%)",440,17,0.0434,4.4077,4.7208,4.4077,3.9282,4.8871,0.3132,0.1911,0.2047,0.0136,UP Naik
+BG3,RPG,15,Topic_15,,129,10,0.0255,4.3595,3.9167,4.3595,3.2747,5.4442,-0.4428,0.1112,0.0999,-0.0113,DOWN Turun
+BG3,RPG,17,17_buy_worth_price_buy game,"buy(42.5%), worth(38.6%), price(23.6%), buy game(12.6%), wait(11.0%), sale(11.0%",127,11,0.0281,4.4797,4.875,4.4797,3.4256,5.5338,0.3953,0.1257,0.1368,0.0111,UP Naik
+BG3,RPG,7,7_act_start,"act(95.9%), start(15.9%)",290,12,0.0306,3.6277,3.2917,3.6277,2.7624,4.4931,-0.3361,0.1111,0.1008,-0.0103,DOWN Turun
+BG3,RPG,20,Topic_20,,108,10,0.0255,4.5186,4.9167,4.5186,3.6208,5.4164,0.3981,0.1153,0.1254,0.0102,UP Naik
+BG3,RPG,18,18_crpg_crpgs_ttrpg_genre,"crpg(49.2%), crpgs(23.4%), ttrpg(22.6%), genre(13.7%), good crpg(12.1%), ttrpgs(",124,8,0.0204,4.433,4.0,4.433,3.6365,5.2295,-0.433,0.0905,0.0816,-0.0088,DOWN Turun
+BG3,RPG,21,Topic_21,,95,7,0.0179,3.7276,3.25,3.7276,2.27,5.1853,-0.4776,0.0666,0.058,-0.0085,DOWN Turun
+BG3,RPG,10,10_vampire_kill_get_bear,"vampire(26.8%), kill(25.4%), get(24.9%), bear(18.2%), goblin(17.2%), wizard(13.9",209,10,0.0255,3.2147,3.5,3.2147,1.6241,4.8053,0.2853,0.082,0.0893,0.0073,UP Naik
+BG3,RPG,13,13_mod_fun_great_modding,"mod(91.0%), fun(30.3%), great(29.0%), modding(15.5%), community(14.8%)",155,10,0.0255,4.4254,4.7083,4.4254,3.5186,5.3322,0.2829,0.1129,0.1201,0.0072,UP Naik
+BG3,RPG,5,5,,384,22,0.0561,4.6435,4.5286,4.6435,4.1476,5.1394,-0.1149,0.2606,0.2542,-0.0065,DOWN Turun
+BG3,RPG,25,Topic_25,,68,9,0.023,4.7207,4.9167,4.7207,3.7976,5.6439,0.1959,0.1084,0.1129,0.0045,UP Naik
+BG3,RPG,19,19_like_romance_sex_date,"like(50.4%), romance(30.1%), sex(22.1%), date(21.2%), not(19.5%), gay(18.6%), fe",113,13,0.0332,3.2053,3.3333,3.2053,1.8113,4.5993,0.128,0.1063,0.1105,0.0042,UP Naik
+BG3,RPG,23,Topic_23,,76,9,0.023,4.4264,4.25,4.4264,3.1918,5.661,-0.1764,0.1016,0.0976,-0.0041,DOWN Turun
+BG3,RPG,0,0_gate_baldur_baldur gate_feel,"gate(97.1%), baldur(78.6%), baldur gate(78.1%), feel(43.1%), choice(38.8%)",1486,57,0.1454,4.3127,4.3393,4.3127,4.0271,4.5984,0.0265,0.6271,0.631,0.0039,UP Naik
+BG3,RPG,11,11_story_character_recommend_play game,"story(62.4%), character(60.2%), recommend(21.5%), play game(14.4%)",181,11,0.0281,4.595,4.7321,4.595,4.1362,5.0539,0.1371,0.1289,0.1328,0.0038,UP Naik
+BG3,RPG,28,Topic_28,,50,4,0.0102,4.4425,4.75,4.4425,3.264,5.6211,0.3075,0.0453,0.0485,0.0031,UP Naik
+BG3,RPG,22,Topic_22,,83,5,0.0128,4.1906,4.375,4.1906,2.7763,5.6049,0.1844,0.0535,0.0558,0.0024,UP Naik
+BG3,RPG,12,12_divinity_sin_original_divinity original,"divinity(78.8%), sin(47.1%), original(46.5%), divinity original(44.7%), original",170,7,0.0179,3.6205,3.75,3.6205,2.6265,4.6144,0.1295,0.0647,0.067,0.0023,UP Naik
+BG3,RPG,24,Topic_24,,73,7,0.0179,2.453,2.5833,2.453,0.9623,3.9437,0.1303,0.0438,0.0461,0.0023,UP Naik
+BG3,RPG,16,Topic_16,,127,5,0.0128,4.8307,5.0,4.8307,4.3868,5.2746,0.1693,0.0616,0.0638,0.0022,UP Naik
+BG3,RPG,4,4_want_fight,"want(33.3%), fight(21.4%)",420,16,0.0408,3.451,3.506,3.451,2.7711,4.131,0.0549,0.1409,0.1431,0.0022,UP Naik
+BG3,RPG,6,6_dnd_play dnd_dnd game_like dnd,"dnd(98.8%), play dnd(19.5%), dnd game(11.5%), like dnd(10.7%)",338,25,0.0638,4.4379,4.4595,4.4379,3.8372,5.0386,0.0216,0.283,0.2844,0.0014,UP Naik
+BG3,RPG,2,2,,497,28,0.0714,4.4637,4.473,4.4637,4.0484,4.8789,0.0093,0.3188,0.3195,0.0007,STABLE Stabil
+BG3,RPG,14,14_love_astarion_gale_shadowheart,"love(41.7%), astarion(31.9%), gale(30.6%), shadowheart(27.8%), karlach(24.3%), w",144,6,0.0153,4.0424,4.0,4.0424,3.0138,5.0711,-0.0424,0.0619,0.0612,-0.0006,DOWN Turun
+BG3,RPG,26,Topic_26,,66,5,0.0128,3.8329,3.875,3.8329,2.3887,5.277,0.0421,0.0489,0.0494,0.0005,UP Naik
+BG3,RPG,27,Topic_27,,54,5,0.0128,2.8764,2.875,2.8764,1.3957,4.3571,-0.0014,0.0367,0.0367,-0.0,STABLE Stabil
+Elden_Ring,RPG,1,1_boss_fight_attack,"boss(88.5%), fight(20.1%), attack(8.9%)",572,42,0.0961,3.6024,2.925,3.6024,2.9066,4.2982,-0.6774,0.3462,0.2811,-0.0651,DOWN Turun
+Elden_Ring,RPG,13,13_tarnish_flame_miquella_shall,"tarnish(38.0%), flame(14.1%), miquella(11.3%), shall(10.6%), ambition(9.9%), res",142,9,0.0206,2.931,5.0,2.931,1.0095,4.8526,2.069,0.0604,0.103,0.0426,UP Naik
+Elden_Ring,RPG,0,0_elden_ring_elden ring,"elden(96.3%), ring(92.8%), elden ring(91.3%)",1993,113,0.2586,4.0061,3.9006,4.0061,3.72,4.2922,-0.1055,1.0359,1.0086,-0.0273,DOWN Turun
+Elden_Ring,RPG,4,4_fix_fps_issue_run,"fix(30.1%), fps(23.9%), issue(23.2%), run(21.8%), support(20.1%), freeze(17.6%),",289,22,0.0503,1.8459,1.3661,1.8459,1.1731,2.5188,-0.4799,0.0929,0.0688,-0.0242,DOWN Turun
+Elden_Ring,RPG,11,11_mod_friend_overpowered_seamless,"mod(43.9%), friend(33.8%), overpowered(29.9%), seamless(24.8%), cooperative(22.9",157,14,0.032,3.5145,4.2333,3.5145,2.1859,4.843,0.7188,0.1126,0.1356,0.023,UP Naik
+Elden_Ring,RPG,7,7_soul_dark_dark soul,"soul(91.9%), dark(68.8%), dark soul(65.2%)",221,15,0.0343,4.1061,4.6083,4.1061,3.3719,4.8404,0.5022,0.1409,0.1582,0.0172,UP Naik
+Elden_Ring,RPG,22,Topic_22,,67,5,0.0114,3.5346,4.75,3.5346,1.9875,5.0818,1.2154,0.0404,0.0543,0.0139,UP Naik
+Elden_Ring,RPG,3,3_recommend_story,"recommend(19.1%), story(11.0%)",444,28,0.0641,4.0071,4.161,4.0071,3.2739,4.7402,0.154,0.2567,0.2666,0.0099,UP Naik
+Elden_Ring,RPG,17,Topic_17,,95,7,0.016,2.377,1.7917,2.377,0.8321,3.9219,-0.5853,0.0381,0.0287,-0.0094,DOWN Turun
+Elden_Ring,RPG,10,10_malenia_ranni_radahn_beat,"malenia(37.4%), ranni(23.3%), radahn(22.7%), beat(19.0%), consort(13.5%), consor",163,13,0.0297,3.4317,3.15,3.4317,1.9844,4.8789,-0.2817,0.1021,0.0937,-0.0084,DOWN Turun
+Elden_Ring,RPG,9,9_hard_fun_difficult_easy,"hard(42.7%), fun(33.3%), difficult(21.1%), easy(15.8%), challenge(14.0%), game h",171,7,0.016,3.9359,3.5,3.9359,3.0004,4.8713,-0.4359,0.063,0.0561,-0.007,DOWN Turun
+Elden_Ring,RPG,15,15,,115,6,0.0137,4.3639,3.875,4.3639,2.9963,5.7316,-0.4889,0.0599,0.0532,-0.0067,DOWN Turun
+Elden_Ring,RPG,19,Topic_19,,90,8,0.0183,2.5956,2.25,2.5956,1.2185,3.9727,-0.3456,0.0475,0.0412,-0.0063,DOWN Turun
+Elden_Ring,RPG,2,2_soul game_like_soul like_like game,"soul game(47.4%), like(42.4%), soul like(27.5%), like game(17.2%), play soul(13.",483,31,0.0709,4.3462,4.2694,4.3462,3.7891,4.9032,-0.0767,0.3083,0.3029,-0.0054,DOWN Turun
+Elden_Ring,RPG,18,Topic_18,,90,11,0.0252,4.0427,3.8333,4.0427,2.8063,5.2791,-0.2093,0.1018,0.0965,-0.0053,DOWN Turun
+Elden_Ring,RPG,5,5_game_good_time_good game,"game(94.6%), good(40.6%), time(33.0%), good game(29.5%), game play(21.8%), maste",261,19,0.0435,4.6711,4.7833,4.6711,4.1347,5.2075,0.1122,0.2031,0.208,0.0049,UP Naik
+Elden_Ring,RPG,20,Topic_20,,89,8,0.0183,3.6428,3.4583,3.6428,1.9182,5.3674,-0.1845,0.0667,0.0633,-0.0034,DOWN Turun
+Elden_Ring,RPG,14,14_hour_100_hour game_hour play,"hour(87.4%), 100(11.9%), hour game(11.1%), hour play(8.9%), play hour(8.1%)",135,7,0.016,3.7538,3.5417,3.7538,2.2449,5.2626,-0.2121,0.0601,0.0567,-0.0034,DOWN Turun
+Elden_Ring,RPG,24,Topic_24,,55,4,0.0092,4.4167,4.75,4.4167,3.5006,5.3327,0.3333,0.0404,0.0435,0.0031,UP Naik
+Elden_Ring,RPG,23,Topic_23,,66,6,0.0137,3.7901,3.5833,3.7901,2.0524,5.5278,-0.2068,0.052,0.0492,-0.0028,DOWN Turun
+Elden_Ring,RPG,16,16_try,try(33.0%),109,9,0.0206,4.0372,4.1667,4.0372,2.8464,5.228,0.1295,0.0831,0.0858,0.0027,UP Naik
+Elden_Ring,RPG,25,Topic_25,,50,5,0.0114,1.9032,2.125,1.9032,0.7286,3.0779,0.2218,0.0218,0.0243,0.0025,UP Naik
+Elden_Ring,RPG,6,6_world_open_open world_lore,"world(64.4%), open(50.0%), open world(49.2%), lore(24.2%), world game(17.8%), am",236,16,0.0366,4.4429,4.3917,4.4429,3.6632,5.2227,-0.0512,0.1627,0.1608,-0.0019,DOWN Turun
+Elden_Ring,RPG,12,12_fromsoft_fromsoftware_fromsoft game_great,"fromsoft(62.0%), fromsoftware(38.7%), fromsoft game(29.3%), great(24.0%), game f",150,9,0.0206,4.2595,4.2083,4.2595,3.3873,5.1317,-0.0511,0.0877,0.0867,-0.0011,DOWN Turun
+Elden_Ring,RPG,21,Topic_21,,87,8,0.0183,3.0762,3.125,3.0762,1.5776,4.5748,0.0488,0.0563,0.0572,0.0009,UP Naik
+Elden_Ring,RPG,8,8_play_ps5_xbox_playstation,"play(53.1%), ps5(30.2%), xbox(29.7%), playstation(15.6%), hour xbox(9.9%)",192,15,0.0343,4.4503,4.4667,4.4503,3.5326,5.3679,0.0164,0.1528,0.1533,0.0006,STABLE Stabil
+Witcher_3,RPG,0,0_witcher_feel_geralt,"witcher(81.3%), feel(30.7%), geralt(29.1%)",1901,106,0.2218,4.2081,3.9443,4.2081,3.8699,4.5462,-0.2638,0.9332,0.8747,-0.0585,DOWN Turun
+Witcher_3,RPG,16,16_yennefer_triss_yen_ciri,"yennefer(35.8%), triss(33.8%), yen(25.0%), ciri(8.8%), choose(7.4%), yennifer(6.",148,12,0.0251,3.4308,4.4833,3.4308,2.1071,4.7545,1.0525,0.0861,0.1126,0.0264,UP Naik
+Witcher_3,RPG,5,5_horse_roach_goate_polish,"horse(14.2%), roach(14.2%), goate(5.6%), polish(5.3%), hate(4.0%), rid(3.1%), go",323,18,0.0377,3.3439,2.6979,3.3439,2.3164,4.3714,-0.646,0.1259,0.1016,-0.0243,DOWN Turun
+Witcher_3,RPG,14,14_hour_play hour_hour game_far,"hour(84.2%), play hour(10.3%), hour game(9.7%), far(7.9%), 100 hour(7.3%), day(7",165,13,0.0272,4.0767,3.5208,4.0767,2.9884,5.165,-0.5559,0.1109,0.0958,-0.0151,DOWN Turun
+Witcher_3,RPG,4,4_game_love_love game_amazing game,"game(95.2%), love(16.0%), love game(10.6%), amazing game(7.6%), game love(2.7%)",331,17,0.0356,4.6597,5.0,4.6597,4.1269,5.1926,0.3403,0.1657,0.1778,0.0121,UP Naik
+Witcher_3,RPG,29,Topic_29,,58,7,0.0146,3.7181,4.5,3.7181,1.9175,5.5188,0.7819,0.0544,0.0659,0.0114,UP Naik
+Witcher_3,RPG,7,7_combat_fun_fight_boring,"combat(72.4%), fun(11.6%), fight(11.3%), boring(8.4%), enemy(5.5%)",275,13,0.0272,3.6773,4.0708,3.6773,2.8785,4.4762,0.3935,0.1,0.1107,0.0107,UP Naik
+Witcher_3,RPG,23,Topic_23,,83,7,0.0146,3.7088,4.375,3.7088,2.0196,5.398,0.6662,0.0543,0.0641,0.0098,UP Naik
+Witcher_3,RPG,6,6_perfect_nice_pretty_alright,"perfect(5.3%), nice(4.7%), pretty(3.4%), alright(2.8%), pretty good(2.5%), gud(1",319,22,0.046,4.0874,3.8806,4.0874,3.4855,4.6893,-0.2068,0.1881,0.1786,-0.0095,DOWN Turun
+Witcher_3,RPG,30,Topic_30,,56,5,0.0105,3.6081,4.375,3.6081,1.8139,5.4023,0.7669,0.0377,0.0458,0.008,UP Naik
+Witcher_3,RPG,31,Topic_31,,55,5,0.0105,4.2778,5.0,4.2778,2.8775,5.6781,0.7222,0.0447,0.0523,0.0076,UP Naik
+Witcher_3,RPG,22,Topic_22,,83,12,0.0251,4.7967,4.5,4.7967,3.8923,5.7012,-0.2967,0.1204,0.113,-0.0074,DOWN Turun
+Witcher_3,RPG,27,Topic_27,,67,6,0.0126,4.4298,5.0,4.4298,3.0646,5.795,0.5702,0.0556,0.0628,0.0072,UP Naik
+Witcher_3,RPG,12,12_crash_game crash_bug_run,"crash(40.7%), game crash(16.4%), bug(15.4%), run(14.5%), fix(12.6%), issue(11.2%",214,9,0.0188,2.452,2.125,2.452,1.3303,3.5737,-0.327,0.0462,0.04,-0.0062,DOWN Turun
+Witcher_3,RPG,15,15_2025_mod_2026_gen,"2025(49.0%), mod(27.1%), 2026(15.5%), gen(14.8%), update(13.5%), gen update(11.6",155,12,0.0251,4.3903,4.5833,4.3903,3.4021,5.3785,0.193,0.1102,0.1151,0.0048,UP Naik
+Witcher_3,RPG,25,Topic_25,,68,8,0.0167,4.7297,5.0,4.7297,4.1404,5.319,0.2703,0.0792,0.0837,0.0045,UP Naik
+Witcher_3,RPG,20,Topic_20,,97,6,0.0126,4.6722,5.0,4.6722,3.4791,5.8653,0.3278,0.0586,0.0628,0.0041,UP Naik
+Witcher_3,RPG,21,Topic_21,,87,10,0.0209,4.6895,4.5,4.6895,3.6687,5.7103,-0.1895,0.0981,0.0941,-0.004,DOWN Turun
+Witcher_3,RPG,11,11_world_open_open world_world game,"world(91.4%), open(88.8%), open world(88.4%), world game(32.2%), good open(21.0%",233,10,0.0209,4.7473,4.9167,4.7473,4.2705,5.2241,0.1694,0.0993,0.1029,0.0035,UP Naik
+Witcher_3,RPG,8,8_good_great game_game good,"good(71.9%), great game(17.5%), game good(2.6%)",274,22,0.046,4.9247,5.0,4.9247,4.6272,5.2221,0.0753,0.2267,0.2301,0.0035,UP Naik
+Witcher_3,RPG,13,13_quest_main_mission_quest game,"quest(86.4%), main(23.6%), mission(9.4%), quest game(7.3%)",191,11,0.023,4.2953,4.1667,4.2953,3.4619,5.1287,-0.1286,0.0988,0.0959,-0.003,DOWN Turun
+Witcher_3,RPG,10,10_year_game year_old_decade,"year(58.0%), game year(18.0%), old(17.6%), decade(15.3%), later(13.3%), year lat",255,14,0.0293,4.5746,4.6667,4.5746,3.7322,5.417,0.0921,0.134,0.1367,0.0027,UP Naik
+Witcher_3,RPG,3,3_story_good story_great story_story game,"story(82.7%), good story(22.6%), great story(11.9%), story game(11.6%), storylin",336,17,0.0356,4.6414,4.7113,4.6414,4.2561,5.0267,0.0699,0.1651,0.1676,0.0025,UP Naik
+Witcher_3,RPG,18,18_peak_cinema_absolute_absolute cinema,"peak(72.5%), cinema(22.0%), absolute(18.3%), absolute cinema(16.5%), peak game(1",109,9,0.0188,4.279,4.4,4.279,3.0901,5.4679,0.121,0.0806,0.0828,0.0023,UP Naik
+Witcher_3,RPG,1,1_amazing_recommend,"amazing(15.4%), recommend(11.6%)",389,11,0.023,4.4472,4.5208,4.4472,3.8385,5.0558,0.0737,0.1023,0.104,0.0017,UP Naik
+Witcher_3,RPG,9,9_gwent_play gwent_card_game gwent,"gwent(98.1%), play gwent(17.8%), card(16.3%), game gwent(9.6%), round gwent(7.8%",270,18,0.0377,4.0547,4.1,4.0547,3.2889,4.8206,0.0453,0.1527,0.1544,0.0017,UP Naik
+Witcher_3,RPG,24,Topic_24,,73,7,0.0146,4.8974,5.0,4.8974,4.5195,5.2753,0.1026,0.0717,0.0732,0.0015,UP Naik
+Witcher_3,RPG,32,Topic_32,,54,8,0.0167,4.2475,4.3333,4.2475,3.1517,5.3432,0.0859,0.0711,0.0725,0.0014,UP Naik
+Witcher_3,RPG,17,17_play_game play_good game_life,"play(89.5%), game play(85.5%), good game(81.5%), life(10.5%), play life(6.5%), p",124,7,0.0146,4.9116,5.0,4.9116,4.1789,5.6443,0.0884,0.0719,0.0732,0.0013,UP Naik
+Witcher_3,RPG,28,Topic_28,,66,7,0.0146,4.1472,4.0833,4.1472,2.8384,5.456,-0.0639,0.0607,0.0598,-0.0009,DOWN Turun
+Witcher_3,RPG,26,Topic_26,,68,5,0.0105,4.6946,4.625,4.6946,4.1279,5.2612,-0.0696,0.0491,0.0484,-0.0007,DOWN Turun
+Witcher_3,RPG,19,19_immersive_immersive game_immerse_game immersive,"immersive(71.7%), immersive game(13.2%), immerse(7.5%), game immersive(4.7%), st",106,11,0.023,4.6542,4.625,4.6542,4.0483,5.26,-0.0292,0.1071,0.1064,-0.0007,DOWN Turun
+Witcher_3,RPG,33,Topic_33,,51,6,0.0126,4.6944,4.6667,4.6944,3.6766,5.7123,-0.0278,0.0589,0.0586,-0.0003,DOWN Turun
+Witcher_3,RPG,2,2_rpg_good rpg_rpgs_rpg game,"rpg(73.0%), good rpg(33.0%), rpgs(22.0%), rpg game(15.8%), good rpgs(9.0%), grea",355,27,0.0565,4.8432,4.8423,4.8432,4.5724,5.114,-0.0009,0.2736,0.2735,-0.0001,STABLE Stabil
+Euro_Truck_Simulator_2,Simulation,3,Topic_3,,370,17,0.0434,4.1791,3.6667,4.1791,3.4765,4.8818,-0.5125,0.1812,0.159,-0.0222,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,12,Topic_12,,172,10,0.0255,3.96,4.75,3.96,2.7129,5.2071,0.79,0.101,0.1212,0.0202,UP Naik
+Euro_Truck_Simulator_2,Simulation,20,Topic_20,,125,8,0.0204,3.7836,2.8125,3.7836,2.61,4.9572,-0.9711,0.0772,0.0574,-0.0198,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,27,Topic_27,,105,10,0.0255,2.522,1.9167,2.522,0.6851,4.3589,-0.6053,0.0643,0.0489,-0.0154,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,9,Topic_9,,225,12,0.0306,4.2423,4.7292,4.2423,3.2708,5.2137,0.4869,0.1299,0.1448,0.0149,UP Naik
+Euro_Truck_Simulator_2,Simulation,32,Topic_32,,74,5,0.0128,3.4884,4.5,3.4884,2.1542,4.8226,1.0116,0.0445,0.0574,0.0129,UP Naik
+Euro_Truck_Simulator_2,Simulation,8,Topic_8,,237,11,0.0281,4.5324,4.0833,4.5324,3.8252,5.2396,-0.4491,0.1272,0.1146,-0.0126,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,2,Topic_2,,439,20,0.051,3.8505,3.6292,3.8505,2.8716,4.8295,-0.2214,0.1965,0.1852,-0.0113,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,29,Topic_29,,85,5,0.0128,4.0969,3.25,4.0969,2.8353,5.3585,-0.8469,0.0523,0.0415,-0.0108,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,0,Topic_0,,532,25,0.0638,4.4281,4.5674,4.4281,3.9698,4.8864,0.1393,0.2824,0.2913,0.0089,UP Naik
+Euro_Truck_Simulator_2,Simulation,25,Topic_25,,108,8,0.0204,2.5973,2.1667,2.5973,0.7244,4.4703,-0.4307,0.053,0.0442,-0.0088,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,36,Topic_36,,61,6,0.0153,3.3671,3.8333,3.3671,1.9829,4.7514,0.4662,0.0515,0.0587,0.0071,UP Naik
+Euro_Truck_Simulator_2,Simulation,4,Topic_4,,310,12,0.0306,4.4754,4.7,4.4754,3.9791,4.9717,0.2246,0.137,0.1439,0.0069,UP Naik
+Euro_Truck_Simulator_2,Simulation,18,Topic_18,,155,9,0.023,4.6206,4.9167,4.6206,3.8201,5.421,0.2961,0.1061,0.1129,0.0068,UP Naik
+Euro_Truck_Simulator_2,Simulation,34,Topic_34,,63,5,0.0128,3.4955,4.0,3.4955,1.4348,5.5562,0.5045,0.0446,0.051,0.0064,UP Naik
+Euro_Truck_Simulator_2,Simulation,28,Topic_28,,100,4,0.0102,3.8596,3.25,3.8596,2.1313,5.5878,-0.6096,0.0394,0.0332,-0.0062,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,19,Topic_19,,137,5,0.0128,4.2789,4.75,4.2789,3.0758,5.482,0.4711,0.0546,0.0606,0.006,UP Naik
+Euro_Truck_Simulator_2,Simulation,31,Topic_31,,74,7,0.0179,4.503,4.1667,4.503,3.6969,5.3091,-0.3363,0.0804,0.0744,-0.006,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,38,Topic_38,,56,5,0.0128,4.3516,4.75,4.3516,3.4613,5.242,0.3984,0.0555,0.0606,0.0051,UP Naik
+Euro_Truck_Simulator_2,Simulation,15,Topic_15,,165,14,0.0357,3.6678,3.5375,3.6678,2.35,4.9857,-0.1303,0.131,0.1263,-0.0047,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,1,Topic_1,,530,32,0.0816,4.2307,4.1727,4.2307,3.693,4.7683,-0.0579,0.3454,0.3406,-0.0047,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,35,Topic_35,,63,6,0.0153,4.4264,4.125,4.4264,3.1971,5.6557,-0.3014,0.0678,0.0631,-0.0046,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,30,Topic_30,,81,9,0.023,4.5924,4.3958,4.5924,3.9254,5.2594,-0.1966,0.1054,0.1009,-0.0045,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,11,Topic_11,,195,9,0.023,4.3856,4.2083,4.3856,3.6531,5.1182,-0.1773,0.1007,0.0966,-0.0041,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,40,Topic_40,,51,7,0.0179,3.8302,4.0417,3.8302,2.432,5.2284,0.2115,0.0684,0.0722,0.0038,UP Naik
+Euro_Truck_Simulator_2,Simulation,7,Topic_7,,250,16,0.0408,4.4932,4.5833,4.4932,3.7507,5.2357,0.0902,0.1834,0.1871,0.0037,UP Naik
+Euro_Truck_Simulator_2,Simulation,16,Topic_16,,161,8,0.0204,1.8379,1.6667,1.8379,0.8991,2.7768,-0.1713,0.0375,0.034,-0.0035,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,6,Topic_6,,256,15,0.0383,4.2727,4.1833,4.2727,3.5214,5.0239,-0.0893,0.1635,0.1601,-0.0034,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,5,Topic_5,,299,11,0.0281,2.6941,2.8167,2.6941,1.3479,4.0404,0.1225,0.0756,0.079,0.0034,UP Naik
+Euro_Truck_Simulator_2,Simulation,14,Topic_14,,170,11,0.0281,4.6547,4.5333,4.6547,3.9756,5.3339,-0.1214,0.1306,0.1272,-0.0034,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,10,Topic_10,,207,8,0.0204,4.2604,4.4167,4.2604,3.2287,5.292,0.1563,0.0869,0.0901,0.0032,UP Naik
+Euro_Truck_Simulator_2,Simulation,22,Topic_22,,114,7,0.0179,4.2839,4.125,4.2839,3.1423,5.4256,-0.1589,0.0765,0.0737,-0.0028,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,39,Topic_39,,53,4,0.0102,4.4955,4.75,4.4955,3.1752,5.8158,0.2545,0.0459,0.0485,0.0026,UP Naik
+Euro_Truck_Simulator_2,Simulation,23,Topic_23,,111,7,0.0179,3.9503,3.8125,3.9503,2.7646,5.136,-0.1378,0.0705,0.0681,-0.0025,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,33,Topic_33,,70,4,0.0102,4.0455,4.25,4.0455,2.5236,5.5673,0.2045,0.0413,0.0434,0.0021,UP Naik
+Euro_Truck_Simulator_2,Simulation,17,Topic_17,,158,7,0.0179,4.1974,4.2917,4.1974,3.2842,5.1106,0.0943,0.075,0.0766,0.0017,UP Naik
+Euro_Truck_Simulator_2,Simulation,26,Topic_26,,106,5,0.0128,3.3673,3.25,3.3673,1.7066,5.0281,-0.1173,0.043,0.0415,-0.0015,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,24,Topic_24,,109,10,0.0255,4.2078,4.25,4.2078,3.1269,5.2886,0.0422,0.1073,0.1084,0.0011,UP Naik
+Euro_Truck_Simulator_2,Simulation,13,Topic_13,,172,9,0.023,4.6487,4.625,4.6487,4.137,5.1604,-0.0237,0.1067,0.1062,-0.0005,DOWN Turun
+Euro_Truck_Simulator_2,Simulation,37,Topic_37,,60,4,0.0102,4.6992,4.75,4.6992,4.1303,5.2681,0.0508,0.048,0.0485,0.0005,UP Naik
+Euro_Truck_Simulator_2,Simulation,21,Topic_21,,115,5,0.0128,4.9939,5.0,4.9939,4.9364,5.0515,0.0061,0.0637,0.0638,0.0001,STABLE Stabil
+Factorio,Simulation,6,6_buy_content_downloadable_downloadable content,"buy(33.3%), content(31.0%), downloadable(29.6%), downloadable content(29.6%), wo",216,14,0.032,3.1718,4.4643,3.1718,1.8049,4.5387,1.2925,0.1014,0.1427,0.0413,UP Naik
+Factorio,Simulation,14,14_autism_autistic_adhd_people,"autism(51.7%), autistic(18.8%), adhd(16.5%), people(8.5%), ocd(7.4%), autistic p",176,15,0.0342,3.4263,4.5167,3.4263,2.1024,4.7502,1.0904,0.1173,0.1547,0.0373,UP Naik
+Factorio,Simulation,15,15_life_stop_stop play_ruin,"life(50.6%), stop(15.8%), stop play(12.7%), ruin(10.8%), ruin life(8.2%), family",158,13,0.0297,3.2802,4.1562,3.2802,1.9814,4.5789,0.8761,0.0974,0.1234,0.026,UP Naik
+Factorio,Simulation,5,5_game factory_play game_grow game,"game factory(13.7%), play game(9.3%), grow game(6.6%)",227,13,0.0297,3.9249,4.625,3.9249,2.8333,5.0164,0.7001,0.1165,0.1373,0.0208,UP Naik
+Factorio,Simulation,11,11_bug_kill_pollution_kill bug,"bug(55.2%), kill(17.2%), pollution(10.9%), kill bug(9.9%), build factory(6.2%), ",192,7,0.016,3.3366,4.5,3.3366,1.8701,4.8032,1.1634,0.0533,0.0719,0.0186,UP Naik
+Factorio,Simulation,4,4_great_friend_play friend,"great(22.5%), friend(19.5%), play friend(8.1%)",236,14,0.032,4.3678,3.8304,4.3678,3.6964,5.0393,-0.5375,0.1396,0.1224,-0.0172,DOWN Turun
+Factorio,Simulation,8,8_drug_cocaine_heroin_crack cocaine,"drug(30.8%), cocaine(13.0%), heroin(11.5%), crack cocaine(5.8%), addictive crack",208,14,0.032,3.0612,3.5875,3.0612,1.9022,4.2203,0.5263,0.0978,0.1147,0.0168,UP Naik
+Factorio,Simulation,19,19_digital_game crack_game like_digital crack,"digital(15.6%), game crack(14.1%), game like(11.9%), digital crack(11.1%), crack",135,16,0.0365,2.1911,1.7375,2.1911,0.7433,3.639,-0.4536,0.08,0.0635,-0.0166,DOWN Turun
+Factorio,Simulation,10,10_hour_hour game_play hour_spend,"hour(91.7%), hour game(9.8%), play hour(9.3%), spend(6.7%), week(5.7%), 600 hour",193,11,0.0251,3.3084,3.8833,3.3084,1.7843,4.8324,0.5749,0.0831,0.0975,0.0144,UP Naik
+Factorio,Simulation,29,Topic_29,,72,8,0.0183,3.4912,2.8333,3.4912,1.9975,4.9849,-0.6579,0.0638,0.0518,-0.012,DOWN Turun
+Factorio,Simulation,0,0_feel_new,"feel(16.8%), new(15.7%)",713,39,0.089,3.8248,3.9562,3.8248,3.2659,4.3836,0.1315,0.3406,0.3523,0.0117,UP Naik
+Factorio,Simulation,31,Topic_31,,56,5,0.0114,3.3746,4.25,3.3746,1.3988,5.3503,0.8754,0.0385,0.0485,0.01,UP Naik
+Factorio,Simulation,17,17_engineer_engineering_solve_math,"engineer(33.3%), engineering(19.1%), solve(14.2%), math(12.1%), problem(12.1%), ",141,13,0.0297,4.0657,3.75,4.0657,2.7445,5.3869,-0.3157,0.1207,0.1113,-0.0094,DOWN Turun
+Factorio,Simulation,18,18_cracktorio_reason_cracktorio reason_call,"cracktorio(86.7%), reason(22.2%), cracktorio reason(16.3%), call(15.6%), call cr",135,12,0.0274,2.6743,2.3333,2.6743,0.9238,4.4247,-0.3409,0.0733,0.0639,-0.0093,DOWN Turun
+Factorio,Simulation,35,Topic_35,,53,6,0.0137,3.8869,3.25,3.8869,2.4623,5.3116,-0.6369,0.0532,0.0445,-0.0087,DOWN Turun
+Factorio,Simulation,7,7_addictive_addict_addiction_highly,"addictive(43.0%), addict(25.7%), addiction(13.6%), highly(6.1%), addicted(5.6%),",214,13,0.0297,4.2772,4.4875,4.2772,3.4715,5.0828,0.2103,0.1269,0.1332,0.0062,UP Naik
+Factorio,Simulation,20,20_good_pretty_pretty good_cool,"good(55.4%), pretty(16.9%), pretty good(13.8%), cool(9.2%), nice(6.2%), good goo",130,15,0.0342,4.1355,4.3125,4.1355,3.2597,5.0113,0.177,0.1416,0.1477,0.0061,UP Naik
+Factorio,Simulation,24,Topic_24,,91,6,0.0137,2.0663,1.625,2.0663,0.5004,3.6322,-0.4413,0.0283,0.0223,-0.006,DOWN Turun
+Factorio,Simulation,3,3_space_age_space age_base game,"space(69.3%), age(55.3%), space age(54.5%), base game(18.4%), rocket(17.2%), exp",244,13,0.0297,4.037,4.225,4.037,3.1313,4.9427,0.188,0.1198,0.1254,0.0056,UP Naik
+Factorio,Simulation,34,Topic_34,,53,6,0.0137,3.0376,3.375,3.0376,2.3075,3.7678,0.3374,0.0416,0.0462,0.0046,UP Naik
+Factorio,Simulation,21,21_brain_hurt_make_head,"brain(55.2%), hurt(13.6%), make(12.0%), head(7.2%), stupid(6.4%), smart(6.4%), b",125,8,0.0183,3.2798,3.5,3.2798,1.7786,4.781,0.2202,0.0599,0.0639,0.004,UP Naik
+Factorio,Simulation,16,16_recommend,recommend(12.0%),142,10,0.0228,4.1603,4.0,4.1603,2.7989,5.5217,-0.1603,0.095,0.0913,-0.0037,DOWN Turun
+Factorio,Simulation,25,Topic_25,,87,7,0.016,4.2943,4.5,4.2943,3.1769,5.4117,0.2057,0.0686,0.0719,0.0033,UP Naik
+Factorio,Simulation,23,Topic_23,,94,11,0.0251,4.7043,4.825,4.7043,3.9647,5.4438,0.1207,0.1181,0.1212,0.003,UP Naik
+Factorio,Simulation,1,1_expand_expand factory_factory expand_factory factory,"expand(7.8%), expand factory(3.1%), factory expand(3.1%), factory factory(2.9%)",449,36,0.0822,4.2491,4.2184,4.2491,3.6774,4.8207,-0.0306,0.3492,0.3467,-0.0025,DOWN Turun
+Factorio,Simulation,32,Topic_32,,54,8,0.0183,4.8667,5.0,4.8667,4.1353,5.598,0.1333,0.0889,0.0913,0.0024,UP Naik
+Factorio,Simulation,9,9_game_love_great game_perfect,"game(80.7%), love(14.4%), great game(10.4%), perfect(8.4%), perfect game(6.4%), ",202,14,0.032,4.5109,4.575,4.5109,3.8804,5.1414,0.0641,0.1442,0.1462,0.002,UP Naik
+Factorio,Simulation,36,Topic_36,,52,8,0.0183,3.0625,3.1667,3.0625,1.1354,4.9896,0.1042,0.0559,0.0578,0.0019,UP Naik
+Factorio,Simulation,22,22_belt_conveyor_conveyor belt_eye,"belt(91.0%), conveyor(47.0%), conveyor belt(45.0%), eye(17.0%), dream(17.0%), cl",100,6,0.0137,3.6167,3.75,3.6167,2.1349,5.0984,0.1333,0.0495,0.0514,0.0018,UP Naik
+Factorio,Simulation,27,Topic_27,,80,6,0.0137,3.2519,3.125,3.2519,1.4391,5.0647,-0.1269,0.0445,0.0428,-0.0017,DOWN Turun
+Factorio,Simulation,33,Topic_33,,54,5,0.0114,3.3952,3.5,3.3952,1.5318,5.2587,0.1048,0.0388,0.04,0.0012,UP Naik
+Factorio,Simulation,13,13_good game_game time_game play_favorite,"good game(51.4%), game time(16.4%), game play(16.4%), favorite(9.0%), favorite g",177,10,0.0228,4.9476,5.0,4.9476,4.6459,5.2493,0.0524,0.113,0.1142,0.0012,UP Naik
+Factorio,Simulation,12,12_addictive game_game addictive_addict game_game addict,"addictive game(12.4%), game addictive(9.1%), addict game(7.5%), game addict(7.0%",186,14,0.032,4.2624,4.2917,4.2624,3.1813,5.3434,0.0293,0.1362,0.1372,0.0009,UP Naik
+Factorio,Simulation,26,Topic_26,,83,6,0.0137,4.7,4.75,4.7,3.8272,5.5728,0.05,0.0644,0.0651,0.0007,UP Naik
+Factorio,Simulation,2,2_automation_automation game_good automation_automate,"automation(83.4%), automation game(43.6%), good automation(17.0%), automate(9.3%",259,17,0.0388,4.5852,4.6,4.5852,4.0132,5.1572,0.0148,0.178,0.1785,0.0006,STABLE Stabil
+Factorio,Simulation,37,Topic_37,,50,7,0.016,2.9557,2.9167,2.9557,1.1178,4.7937,-0.0391,0.0472,0.0466,-0.0006,DOWN Turun
+Factorio,Simulation,30,Topic_30,,70,4,0.0091,4.5436,4.5,4.5436,3.7679,5.3193,-0.0436,0.0415,0.0411,-0.0004,DOWN Turun
+Factorio,Simulation,28,Topic_28,,74,8,0.0183,3.9946,4.0,3.9946,3.0492,4.94,0.0054,0.073,0.0731,0.0001,STABLE Stabil
+Stardew_Valley,Simulation,8,8_haley_love_sebastian_shane,"haley(30.1%), love(30.1%), sebastian(23.3%), shane(19.2%), abigail(17.1%), love ",146,15,0.0226,4.1345,3.2,4.1345,2.6912,5.5777,-0.9345,0.0935,0.0724,-0.0211,DOWN Turun
+Stardew_Valley,Simulation,2,2_farm_fishing_fish,"farm(40.1%), fishing(17.6%), fish(12.4%)",1607,99,0.1493,4.1833,4.2648,4.1833,3.9031,4.4634,0.0815,0.6247,0.6368,0.0122,UP Naik
+Stardew_Valley,Simulation,4,4_cozy_cozy game_game cozy,"cozy(93.3%), cozy game(49.5%), game cozy(9.8%)",386,30,0.0452,4.5086,4.7435,4.5086,4.0689,4.9484,0.2349,0.204,0.2146,0.0106,UP Naik
+Stardew_Valley,Simulation,12,Topic_12,,82,6,0.009,3.7943,4.6667,3.7943,2.3095,5.2791,0.8724,0.0343,0.0422,0.0079,UP Naik
+Stardew_Valley,Simulation,0,0_game_play_good_hour,"game(89.8%), play(54.6%), good(21.2%), hour(19.8%), game play(14.1%), play game(",3081,232,0.3499,4.3812,4.3603,4.3812,4.1981,4.5642,-0.0209,1.5331,1.5258,-0.0073,DOWN Turun
+Stardew_Valley,Simulation,5,5_recommend_fun_friend,"recommend(28.3%), fun(25.5%), friend(13.6%)",353,22,0.0332,4.5357,4.7421,4.5357,3.963,5.1085,0.2063,0.1505,0.1574,0.0068,UP Naik
+Stardew_Valley,Simulation,1,1_feel,feel(24.2%),1966,151,0.2278,4.4306,4.4078,4.4306,4.2393,4.6219,-0.0227,1.0091,1.0039,-0.0052,DOWN Turun
+Stardew_Valley,Simulation,11,Topic_11,,97,8,0.0121,4.3856,4.7917,4.3856,3.5327,5.2384,0.4061,0.0529,0.0578,0.0049,UP Naik
+Stardew_Valley,Simulation,6,6_sim_farming_farming sim_simulator,"sim(82.5%), farming(76.7%), farming sim(55.5%), simulator(15.0%), farm sim(12.0%",326,18,0.0271,4.5491,4.725,4.5491,4.0105,5.0876,0.1759,0.1235,0.1283,0.0048,UP Naik
+Stardew_Valley,Simulation,14,Topic_14,,64,9,0.0136,4.4394,4.7917,4.4394,3.5006,5.3781,0.3523,0.0603,0.065,0.0048,UP Naik
+Stardew_Valley,Simulation,9,9_concernedape_update_year_amazing,"concernedape(99.2%), update(28.7%), year(24.0%), amazing(20.2%), developer(18.6%",129,10,0.0151,4.6891,5.0,4.6891,3.9897,5.3885,0.3109,0.0707,0.0754,0.0047,UP Naik
+Stardew_Valley,Simulation,15,Topic_15,,59,6,0.009,4.3949,4.75,4.3949,2.8322,5.9577,0.3551,0.0398,0.043,0.0032,UP Naik
+Stardew_Valley,Simulation,10,10_ape_concerned ape_concerned_thank,"ape(97.6%), concerned ape(84.1%), concerned(84.1%), thank(19.8%), thank concerne",126,8,0.0121,4.632,4.875,4.632,3.6783,5.5857,0.243,0.0559,0.0588,0.0029,UP Naik
+Stardew_Valley,Simulation,13,Topic_13,,74,6,0.009,4.175,4.5,4.175,2.9162,5.4338,0.325,0.0378,0.0407,0.0029,UP Naik
+Stardew_Valley,Simulation,3,3_mod_great_community_add,"mod(81.0%), great(19.2%), community(16.4%), add(16.2%), modding(14.1%)",426,23,0.0347,4.6665,4.5952,4.6665,4.2741,5.0588,-0.0712,0.1619,0.1594,-0.0025,DOWN Turun
+Stardew_Valley,Simulation,7,7_moon_harvest moon_harvest_moon game,"moon(99.5%), harvest moon(99.5%), harvest(99.5%), moon game(17.3%), play harvest",202,15,0.0226,4.5475,4.625,4.5475,3.6853,5.4097,0.0775,0.1029,0.1046,0.0018,UP Naik
+Stardew_Valley,Simulation,16,Topic_16,,58,5,0.0075,4.8194,5.0,4.8194,4.2984,5.3404,0.1806,0.0363,0.0377,0.0014,UP Naik
+Terraria,Simulation,1,1_minecraft_like_like minecraft_well,"minecraft(95.5%), like(39.2%), like minecraft(21.3%), well(20.3%), well minecraf",872,73,0.1239,3.9738,4.2251,3.9738,3.6116,4.336,0.2513,0.4925,0.5237,0.0312,UP Naik
+Terraria,Simulation,4,4_slime_die_eye_god,"slime(20.7%), die(17.9%), eye(16.2%), god(15.9%), house(11.1%), bad(5.1%), omg(0",352,26,0.0441,2.9883,3.6333,2.9883,1.9269,4.0496,0.6451,0.1319,0.1604,0.0285,UP Naik
+Terraria,Simulation,3,3_recommend,recommend(21.4%),448,34,0.0577,4.2286,3.9694,4.2286,3.5886,4.8686,-0.2591,0.2441,0.2291,-0.015,DOWN Turun
+Terraria,Simulation,8,8_hour_hour game_play hour_steam,"hour(89.9%), hour game(14.4%), play hour(9.3%), steam(9.3%), account(7.0%)",257,18,0.0306,3.8806,4.3,3.8806,2.9033,4.858,0.4194,0.1186,0.1314,0.0128,UP Naik
+Terraria,Simulation,14,14_update_year_1.4.5_developer,"update(80.7%), year(31.7%), 1.4.5(26.2%), developer(15.9%), free(11.7%), final u",145,14,0.0238,4.0926,4.575,4.0926,2.5857,5.5994,0.4824,0.0973,0.1087,0.0115,UP Naik
+Terraria,Simulation,10,10_play_time_xbox_play game,"play(78.7%), time(27.4%), xbox(26.2%), play game(26.2%), mobile(21.3%), console(",164,16,0.0272,4.5613,4.1389,4.5613,3.8836,5.239,-0.4224,0.1239,0.1124,-0.0115,DOWN Turun
+Terraria,Simulation,0,0_terraria_feel,"terraria(94.7%), feel(18.3%)",2052,169,0.2869,4.0824,4.1216,4.0824,3.7894,4.3754,0.0392,1.1713,1.1826,0.0112,UP Naik
+Terraria,Simulation,11,11_sandbox_sandbox game_good sandbox,"sandbox(95.1%), sandbox game(42.0%), good sandbox(17.9%)",162,13,0.0221,4.3874,4.875,4.3874,3.5444,5.2304,0.4876,0.0968,0.1076,0.0108,UP Naik
+Terraria,Simulation,19,19_moon_lord_moon lord_light,"moon(39.3%), lord(32.1%), moon lord(32.1%), light(28.6%), moonlord(28.6%), empre",112,14,0.0238,3.7542,3.3631,3.7542,2.4142,5.0941,-0.3911,0.0892,0.0799,-0.0093,DOWN Turun
+Terraria,Simulation,23,Topic_23,,60,6,0.0102,3.3095,2.5,3.3095,1.5855,5.0335,-0.8095,0.0337,0.0255,-0.0082,DOWN Turun
+Terraria,Simulation,16,16_achievement_angler_quest_fishing,"achievement(46.8%), angler(38.9%), quest(28.6%), fishing(27.8%), 100(23.8%), fis",126,10,0.017,3.6427,4.0833,3.6427,2.214,5.0714,0.4407,0.0618,0.0693,0.0075,UP Naik
+Terraria,Simulation,6,6_game_good_good game_game play,"game(94.3%), good(37.0%), good game(23.4%), game play(18.4%), buy(13.9%)",316,12,0.0204,4.5764,4.9375,4.5764,4.0512,5.1016,0.3611,0.0932,0.1006,0.0074,UP Naik
+Terraria,Simulation,9,9_love_amazing_great_gameplay,"love(28.5%), amazing(22.7%), great(18.6%), gameplay(15.1%), soundtrack(14.5%), m",172,14,0.0238,4.702,4.425,4.702,4.1809,5.2231,-0.277,0.1118,0.1052,-0.0066,DOWN Turun
+Terraria,Simulation,24,Topic_24,,54,6,0.0102,3.6198,4.1667,3.6198,1.985,5.2546,0.5469,0.0369,0.0424,0.0056,UP Naik
+Terraria,Simulation,18,18_peak_peak game_game peak_get,"peak(99.1%), peak game(31.0%), game peak(19.5%), get(16.8%), peak play(7.1%), ab",113,11,0.0187,4.1592,4.4167,4.1592,3.0752,5.2433,0.2575,0.0777,0.0825,0.0048,UP Naik
+Terraria,Simulation,12,12_wiki_need_use_use wiki,"wiki(95.0%), need(31.9%), use(23.1%), use wiki(20.6%), need wiki(16.2%), open(14",160,14,0.0238,3.6589,3.4821,3.6589,2.9243,4.3935,-0.1768,0.087,0.0828,-0.0042,DOWN Turun
+Terraria,Simulation,5,5_boss_fight_boss fight_cool,"boss(91.5%), fight(25.1%), boss fight(14.5%), cool(12.8%)",351,25,0.0424,4.2929,4.1958,4.2929,3.5557,5.0301,-0.0971,0.1822,0.1781,-0.0041,DOWN Turun
+Terraria,Simulation,21,Topic_21,,77,11,0.0187,3.8765,4.0833,3.8765,2.6135,5.1395,0.2069,0.0724,0.0763,0.0039,UP Naik
+Terraria,Simulation,20,Topic_20,,91,8,0.0136,3.767,4.0,3.767,2.2417,5.2923,0.233,0.0512,0.0543,0.0032,UP Naik
+Terraria,Simulation,7,7_fun_start_guide_tutorial,"fun(44.8%), start(19.9%), guide(17.5%), tutorial(11.2%), understand(10.1%), kill",286,13,0.0221,3.505,3.4167,3.505,2.7527,4.2573,-0.0883,0.0774,0.0754,-0.0019,DOWN Turun
+Terraria,Simulation,2,2_mod_tmodloader_content_calamity,"mod(68.2%), tmodloader(19.5%), content(16.6%), calamity(13.0%)",625,42,0.0713,4.3846,4.411,4.3846,3.9955,4.7737,0.0264,0.3127,0.3145,0.0019,UP Naik
+Terraria,Simulation,15,15_friend_play friend_multiplayer_solo,"friend(79.6%), play friend(28.9%), multiplayer(17.6%), solo(15.5%), friend play(",142,9,0.0153,3.6148,3.5,3.6148,2.3095,4.9201,-0.1148,0.0552,0.0535,-0.0018,DOWN Turun
+Terraria,Simulation,17,17_mode_hard_master_master mode,"mode(62.7%), hard(33.9%), master(31.4%), master mode(28.0%), hardmode(23.7%), ha",118,14,0.0238,3.8939,3.8438,3.8939,3.0076,4.7802,-0.0501,0.0926,0.0914,-0.0012,DOWN Turun
+Terraria,Simulation,22,Topic_22,,72,7,0.0119,4.0073,3.9167,4.0073,2.9791,5.0354,-0.0906,0.0476,0.0465,-0.0011,DOWN Turun
+Terraria,Simulation,13,13_world_control_fix_lose,"world(18.2%), control(16.2%), fix(15.6%), lose(13.6%), file(12.3%), controller(1",154,10,0.017,2.1608,2.1875,2.1608,1.3084,3.0131,0.0267,0.0367,0.0371,0.0005,UP Naik
+Civ_VI,Strategy,7,7_crash_mac_work_fix,"crash(46.0%), mac(19.9%), work(17.6%), fix(12.5%), run(11.4%), bug(10.8%), game ",176,15,0.0558,1.5494,2.125,1.5494,0.7519,2.3469,0.5756,0.0864,0.1185,0.0321,UP Naik
+Civ_VI,Strategy,11,11_fun_experience_educational_complicated,"fun(61.0%), experience(4.9%), educational(4.1%), complicated(4.1%), fun educatio",123,11,0.0409,4.0771,3.3833,4.0771,3.0159,5.1384,-0.6938,0.1667,0.1384,-0.0284,DOWN Turun
+Civ_VI,Strategy,3,3_game_great_great game_love,"game(96.1%), great(20.4%), great game(17.6%), love(10.0%), game fun(6.1%), game ",279,24,0.0892,4.39,4.65,4.39,3.7009,5.0791,0.26,0.3917,0.4149,0.0232,UP Naik
+Civ_VI,Strategy,16,Topic_16,,85,10,0.0372,3.294,2.7083,3.294,1.6864,4.9017,-0.5857,0.1225,0.1007,-0.0218,DOWN Turun
+Civ_VI,Strategy,21,Topic_21,,66,8,0.0297,4.2829,3.625,4.2829,3.0146,5.5512,-0.6579,0.1274,0.1078,-0.0196,DOWN Turun
+Civ_VI,Strategy,4,4_nuke_war_gandhi_ghandi,"nuke(30.6%), war(16.2%), gandhi(11.5%), ghandi(7.7%), nuclear(7.7%), people(6.0%",235,14,0.052,3.2946,3.6458,3.2946,2.0742,4.5151,0.3512,0.1715,0.1897,0.0183,UP Naik
+Civ_VI,Strategy,24,Topic_24,,56,7,0.026,4.0766,4.6667,4.0766,2.4932,5.66,0.5901,0.1061,0.1214,0.0154,UP Naik
+Civ_VI,Strategy,13,Topic_13,,114,9,0.0335,3.2717,3.7083,3.2717,1.8364,4.707,0.4366,0.1095,0.1241,0.0146,UP Naik
+Civ_VI,Strategy,20,Topic_20,,68,8,0.0297,4.1,4.5833,4.1,2.7767,5.4233,0.4833,0.1219,0.1363,0.0144,UP Naik
+Civ_VI,Strategy,9,9_well_well civ_civ7_civ well,"well(45.5%), well civ(28.2%), civ7(12.2%), civ well(3.2%)",156,10,0.0372,4.1132,4.4833,4.1132,2.9521,5.2743,0.3701,0.1529,0.1667,0.0138,UP Naik
+Civ_VI,Strategy,5,5_civ game_play civ,"civ game(44.9%), play civ(15.8%)",234,17,0.0632,4.4152,4.625,4.4152,3.6932,5.1371,0.2098,0.279,0.2923,0.0133,UP Naik
+Civ_VI,Strategy,6,6_good_cool_pretty_awesome,"good(36.0%), cool(7.5%), pretty(7.0%), awesome(6.5%), alright(5.5%), classic(5.5",200,14,0.052,4.1249,3.875,4.1249,3.39,4.8598,-0.2499,0.2147,0.2017,-0.013,DOWN Turun
+Civ_VI,Strategy,15,Topic_15,,92,6,0.0223,4.0667,4.625,4.0667,2.6238,5.5095,0.5583,0.0907,0.1032,0.0125,UP Naik
+Civ_VI,Strategy,22,Topic_22,,63,6,0.0223,2.4811,3.0,2.4811,0.4376,4.5246,0.5189,0.0553,0.0669,0.0116,UP Naik
+Civ_VI,Strategy,2,2_friend_curve_fun play,"friend(19.7%), curve(7.6%), fun play(7.0%)",330,17,0.0632,4.1196,4.2857,4.1196,3.6253,4.6139,0.1661,0.2603,0.2708,0.0105,UP Naik
+Civ_VI,Strategy,14,Topic_14,,99,5,0.0186,3.1875,2.625,3.1875,1.772,4.603,-0.5625,0.0592,0.0488,-0.0105,DOWN Turun
+Civ_VI,Strategy,23,Topic_23,,63,8,0.0297,3.95,4.25,3.95,2.6062,5.2938,0.3,0.1175,0.1264,0.0089,UP Naik
+Civ_VI,Strategy,19,Topic_19,,69,8,0.0297,4.7037,5.0,4.7037,3.7226,5.6848,0.2963,0.1399,0.1487,0.0088,UP Naik
+Civ_VI,Strategy,17,Topic_17,,71,7,0.026,3.6739,3.375,3.6739,2.0787,5.269,-0.2989,0.0956,0.0878,-0.0078,DOWN Turun
+Civ_VI,Strategy,1,1_spyware_eula_datum_information,"spyware(35.3%), eula(28.4%), datum(19.0%), information(16.5%), user(12.4%), priv",436,5,0.0186,1.8362,2.25,1.8362,0.5598,3.1127,0.4138,0.0341,0.0418,0.0077,UP Naik
+Civ_VI,Strategy,25,Topic_25,,56,6,0.0223,4.5746,4.9167,4.5746,3.6313,5.5179,0.3421,0.102,0.1097,0.0076,UP Naik
+Civ_VI,Strategy,8,8_strategy_strategy game_strategic_good strategy,"strategy(67.3%), strategy game(47.3%), strategic(13.3%), good strategy(10.9%), g",165,14,0.052,4.472,4.35,4.472,3.6358,5.3082,-0.122,0.2327,0.2264,-0.0063,DOWN Turun
+Civ_VI,Strategy,0,0_civilization_feel,"civilization(62.9%), feel(22.0%)",450,21,0.0781,3.7131,3.7839,3.7131,3.0477,4.3784,0.0709,0.2899,0.2954,0.0055,UP Naik
+Civ_VI,Strategy,10,10_content_downloadable_downloadable content_buy,"content(35.0%), downloadable(32.2%), downloadable content(32.2%), buy(27.3%), sa",143,8,0.0297,3.1591,3.0,3.1591,1.6819,4.6363,-0.1591,0.094,0.0892,-0.0047,DOWN Turun
+Civ_VI,Strategy,18,Topic_18,,71,7,0.026,4.4589,4.625,4.4589,3.1783,5.7395,0.1661,0.116,0.1204,0.0043,UP Naik
+Civ_VI,Strategy,12,12_hour_play_spend_hour game,"hour(80.2%), play(52.1%), spend(14.9%), hour game(12.4%), play game(12.4%), hour",121,4,0.0149,3.6727,3.75,3.6727,2.2442,5.1012,0.0773,0.0546,0.0558,0.0011,UP Naik
+Dota2,Strategy,28,28_sanity_lose_lose sanity_crazy,"sanity(65.0%), lose(28.0%), lose sanity(20.0%), crazy(9.0%), insanity(8.0%), san",100,7,0.0156,3.5132,2.0,3.5132,1.6933,5.3331,-1.5132,0.0548,0.0312,-0.0236,DOWN Turun
+Dota2,Strategy,38,Topic_38,,62,8,0.0178,3.4099,2.125,3.4099,1.8217,4.9981,-1.2849,0.0608,0.0379,-0.0229,DOWN Turun
+Dota2,Strategy,7,7_toxic_player_toxic player_toxic game,"toxic(88.6%), player(38.4%), toxic player(19.2%), toxic game(16.0%), game toxic(",219,17,0.0379,2.7136,2.125,2.7136,1.5235,3.9037,-0.5886,0.1027,0.0805,-0.0223,DOWN Turun
+Dota2,Strategy,4,4_rank_matchmaking_team_win,"rank(38.4%), matchmaking(35.5%), team(17.4%), win(14.0%)",242,15,0.0334,2.1295,2.7333,2.1295,1.1754,3.0836,0.6038,0.0711,0.0913,0.0202,UP Naik
+Dota2,Strategy,39,Topic_39,,61,5,0.0111,2.2275,4.0,2.2275,0.1441,4.3108,1.7725,0.0248,0.0445,0.0197,UP Naik
+Dota2,Strategy,21,21_hate_hate game_stop_stop play,"hate(43.1%), hate game(23.3%), stop(18.1%), stop play(13.8%), suck(12.9%), game ",116,9,0.02,2.461,1.5833,2.461,0.7219,4.2001,-0.8777,0.0493,0.0317,-0.0176,DOWN Turun
+Dota2,Strategy,13,13_good_good game_game play_game time,"good(72.6%), good game(67.1%), game play(17.1%), game time(15.2%), great(13.4%),",164,9,0.02,4.8635,4.0,4.8635,4.1027,5.6243,-0.8635,0.0975,0.0802,-0.0173,DOWN Turun
+Dota2,Strategy,33,Topic_33,,84,7,0.0156,3.0841,4.0,3.0841,1.5885,4.5798,0.9159,0.0481,0.0624,0.0143,UP Naik
+Dota2,Strategy,34,Topic_34,,82,9,0.02,3.3138,3.9167,3.3138,1.3708,5.2568,0.6028,0.0664,0.0785,0.0121,UP Naik
+Dota2,Strategy,43,Topic_43,,55,6,0.0134,2.112,3.0,2.112,0.2941,3.9299,0.888,0.0282,0.0401,0.0119,UP Naik
+Dota2,Strategy,1,1_hour_hour game_know_hour life,"hour(86.2%), hour game(12.2%), know(9.4%), hour life(7.1%), hrs(6.3%), hour play",254,12,0.0267,2.7163,3.125,2.7163,1.4162,4.0163,0.4087,0.0726,0.0835,0.0109,UP Naik
+Dota2,Strategy,9,9_stress_want_game stress_stress play,"stress(64.1%), want(16.7%), game stress(11.0%), stress play(9.6%), relax(9.6%), ",209,14,0.0312,4.2124,4.5542,4.2124,3.3795,5.0453,0.3418,0.1313,0.142,0.0107,UP Naik
+Dota2,Strategy,6,6_moba_good moba_moba game_mobas,"moba(88.8%), good moba(30.5%), moba game(20.2%), mobas(13.3%), moba play(7.3%), ",233,11,0.0245,3.6432,3.2083,3.6432,2.3388,4.9475,-0.4348,0.0893,0.0786,-0.0107,DOWN Turun
+Dota2,Strategy,22,22_dota2_like_dota good_warcraft,"dota2(21.7%), like(18.3%), dota good(12.2%), warcraft(9.6%), love dota(7.8%)",115,9,0.02,4.1284,4.625,4.1284,2.7026,5.5542,0.4966,0.0828,0.0927,0.01,UP Naik
+Dota2,Strategy,27,27_brain_cancer_damage_game cancer,"brain(52.9%), cancer(34.3%), damage(9.8%), game cancer(6.9%), cancer game(5.9%),",102,9,0.02,3.1303,3.625,3.1303,1.1833,5.0772,0.4947,0.0627,0.0727,0.0099,UP Naik
+Dota2,Strategy,35,Topic_35,,80,8,0.0178,2.7063,3.2083,2.7063,0.8745,4.5382,0.502,0.0482,0.0572,0.0089,UP Naik
+Dota2,Strategy,36,Topic_36,,79,8,0.0178,1.5587,1.125,1.5587,0.3892,2.7282,-0.4337,0.0278,0.02,-0.0077,DOWN Turun
+Dota2,Strategy,24,24_friend_play friend_fun play_friend play,"friend(89.9%), play friend(40.4%), fun play(11.0%), friend play(7.3%), friendshi",109,8,0.0178,3.799,3.375,3.799,2.5167,5.0814,-0.424,0.0677,0.0601,-0.0076,DOWN Turun
+Dota2,Strategy,29,Topic_29,,97,14,0.0312,1.427,1.2321,1.427,0.7846,2.0693,-0.1948,0.0445,0.0384,-0.0061,DOWN Turun
+Dota2,Strategy,15,15_score_system_report_communication,"score(43.1%), system(40.1%), report(39.4%), communication(29.2%), behavior(27.0%",137,8,0.0178,1.7972,2.125,1.7972,0.5699,3.0245,0.3278,0.032,0.0379,0.0058,UP Naik
+Dota2,Strategy,30,Topic_30,,90,12,0.0267,2.7928,2.5833,2.7928,1.086,4.4996,-0.2095,0.0746,0.069,-0.0056,DOWN Turun
+Dota2,Strategy,2,2_feel_skill_teamwork_depth,"feel(41.1%), skill(27.8%), teamwork(22.6%), depth(22.2%)",248,15,0.0334,3.6129,3.7625,3.6129,2.5438,4.6821,0.1496,0.1207,0.1257,0.005,UP Naik
+Dota2,Strategy,5,5_hard_beginner_curve_easy,"hard(27.5%), beginner(19.5%), curve(9.7%), easy(8.9%), hard learn(8.1%), learnin",236,14,0.0312,3.6068,3.4583,3.6068,2.8142,4.3994,-0.1485,0.1125,0.1078,-0.0046,DOWN Turun
+Dota2,Strategy,25,Topic_25,,104,5,0.0111,3.289,2.875,3.289,1.6401,4.9378,-0.414,0.0366,0.032,-0.0046,DOWN Turun
+Dota2,Strategy,11,11_recommend_life recommend_recommend game,"recommend(28.3%), life recommend(4.8%), recommend game(1.8%)",166,10,0.0223,3.5348,3.3333,3.5348,1.9886,5.081,-0.2014,0.0787,0.0742,-0.0045,DOWN Turun
+Dota2,Strategy,37,Topic_37,,66,6,0.0134,1.4167,1.125,1.4167,0.3225,2.5109,-0.2917,0.0189,0.015,-0.0039,DOWN Turun
+Dota2,Strategy,3,3_mental_health_mental health_depression,"mental(55.6%), health(35.8%), mental health(34.6%), depression(13.6%), mentally(",243,15,0.0334,3.4381,3.5417,3.4381,2.1794,4.6967,0.1036,0.1149,0.1183,0.0035,UP Naik
+Dota2,Strategy,19,19_anger_rage_issue_anger issue,"anger(25.4%), rage(18.0%), issue(13.9%), anger issue(13.1%), suffer(9.8%), peace",122,8,0.0178,3.5039,3.3125,3.5039,2.0117,4.9961,-0.1914,0.0624,0.059,-0.0034,DOWN Turun
+Dota2,Strategy,17,17_russian_russians_russia_english,"russian(59.1%), russians(33.1%), russia(8.7%), english(7.1%), west(5.5%), region",127,16,0.0356,2.5671,2.4762,2.5671,1.0893,4.0449,-0.0909,0.0915,0.0882,-0.0032,DOWN Turun
+Dota2,Strategy,20,Topic_20,,118,7,0.0156,4.0862,4.2917,4.0862,2.7266,5.4459,0.2054,0.0637,0.0669,0.0032,UP Naik
+Dota2,Strategy,12,12_addictive_addict_not_drug,"addictive(41.5%), addict(18.3%), not(14.0%), drug(13.4%), addicted(10.4%), addic",164,11,0.0245,3.4848,3.6042,3.4848,2.2019,4.7677,0.1194,0.0854,0.0883,0.0029,UP Naik
+Dota2,Strategy,42,Topic_42,,56,6,0.0134,2.2939,2.5,2.2939,0.6605,3.9272,0.2061,0.0307,0.0334,0.0028,UP Naik
+Dota2,Strategy,41,Topic_41,,60,7,0.0156,4.2221,4.375,4.2221,3.0966,5.3476,0.1529,0.0658,0.0682,0.0024,UP Naik
+Dota2,Strategy,32,Topic_32,,85,5,0.0111,4.415,4.625,4.415,3.6395,5.1906,0.21,0.0492,0.0515,0.0023,UP Naik
+Dota2,Strategy,10,10_game_fun_love_love game,"game(91.3%), fun(24.5%), love(20.4%), love game(12.8%), game fun(8.2%), like gam",196,10,0.0223,4.2282,4.3333,4.2282,3.1786,5.2779,0.1051,0.0942,0.0965,0.0023,UP Naik
+Dota2,Strategy,16,16_community_friendly_toxic community_good community,"community(89.1%), friendly(15.6%), toxic community(14.8%), good community(9.4%),",128,10,0.0223,3.1746,3.2708,3.1746,1.665,4.6842,0.0962,0.0707,0.0728,0.0021,UP Naik
+Dota2,Strategy,40,Topic_40,,61,4,0.0089,4.193,4.0,4.193,3.1722,5.2137,-0.193,0.0374,0.0356,-0.0017,DOWN Turun
+Dota2,Strategy,14,14_year_game year_play year_old,"year(48.6%), game year(11.1%), play year(11.1%), old(9.7%), childhood(9.0%), mem",144,8,0.0178,4.3725,4.4375,4.3725,3.5642,5.1808,0.065,0.0779,0.0791,0.0012,UP Naik
+Dota2,Strategy,31,Topic_31,,86,9,0.02,3.324,3.2708,3.324,1.417,5.231,-0.0532,0.0666,0.0656,-0.0011,DOWN Turun
+Dota2,Strategy,0,0_life_ruin_play game_ruin life,"life(66.3%), ruin(21.5%), play game(18.0%), ruin life(17.7%), game ruin(8.6%), l",362,22,0.049,3.0616,3.0833,3.0616,2.0335,4.0896,0.0217,0.15,0.1511,0.0011,UP Naik
+Dota2,Strategy,18,18_play dota_game dota,"play dota(26.2%), game dota(4.8%)",126,9,0.02,4.3284,4.375,4.3284,3.3464,5.3103,0.0466,0.0868,0.0877,0.0009,UP Naik
+Dota2,Strategy,44,Topic_44,,52,6,0.0134,3.4404,3.5,3.4404,1.9633,4.9175,0.0596,0.046,0.0468,0.0008,UP Naik
+Dota2,Strategy,45,Topic_45,,50,6,0.0134,3.1943,3.25,3.1943,2.5496,3.8391,0.0557,0.0427,0.0434,0.0007,UP Naik
+Dota2,Strategy,8,8_smurf_account_smurfs_smurf account,"smurf(74.7%), account(25.3%), smurfs(16.6%), smurf account(10.6%), smurf game(10",217,14,0.0312,1.7412,1.75,1.7412,0.8292,2.6533,0.0088,0.0543,0.0546,0.0003,STABLE Stabil
+Dota2,Strategy,26,26,,102,17,0.0379,1.6374,1.6417,1.6374,0.5076,2.7672,0.0043,0.062,0.0622,0.0002,STABLE Stabil
+Dota2,Strategy,23,23_match_disconnect_server_get,"match(33.9%), disconnect(26.8%), server(25.9%), get(23.2%), fix(19.6%), connecti",112,4,0.0089,1.4981,1.5,1.4981,0.5696,2.4266,0.0019,0.0133,0.0134,0.0,STABLE Stabil
+Warhammer_III,Strategy,6,6_war_total war_total_war game,"war(92.3%), total war(82.5%), total(82.5%), war game(43.1%), good total(22.8%), ",246,15,0.0405,4.1213,3.5417,4.1213,3.2073,5.0353,-0.5796,0.1671,0.1436,-0.0235,DOWN Turun
+Warhammer_III,Strategy,0,0_developer_money,"developer(16.4%), money(10.8%)",1304,29,0.0784,2.5635,2.8254,2.5635,1.6928,3.4341,0.2619,0.2009,0.2214,0.0205,UP Naik
+Warhammer_III,Strategy,31,Topic_31,,65,34,0.0919,1.6058,1.3849,1.6058,0.6296,2.582,-0.2209,0.1476,0.1273,-0.0203,DOWN Turun
+Warhammer_III,Strategy,23,23_empire_immortal_immortal empire_campaign,"empire(98.1%), immortal(93.2%), immortal empire(90.3%), campaign(41.7%), empire ",103,6,0.0162,3.5954,2.375,3.5954,2.1176,5.0732,-1.2204,0.0583,0.0385,-0.0198,DOWN Turun
+Warhammer_III,Strategy,28,Topic_28,,70,4,0.0108,3.9444,2.25,3.9444,2.2298,5.659,-1.6944,0.0426,0.0243,-0.0183,DOWN Turun
+Warhammer_III,Strategy,14,14_elf_chaos_dwarf_high,"elf(25.7%), chaos(19.7%), dwarf(19.1%), high(13.8%), dinosaur(5.9%), master(3.9%",152,7,0.0189,3.3173,2.4583,3.3173,1.8169,4.8177,-0.859,0.0628,0.0465,-0.0163,DOWN Turun
+Warhammer_III,Strategy,19,Topic_19,,122,10,0.027,2.3382,1.75,2.3382,1.2944,3.382,-0.5882,0.0632,0.0473,-0.0159,DOWN Turun
+Warhammer_III,Strategy,27,Topic_27,,72,70,0.1892,2.3349,2.2524,2.3349,1.4227,3.2472,-0.0825,0.4417,0.4261,-0.0156,DOWN Turun
+Warhammer_III,Strategy,7,7,,241,14,0.0378,2.7589,3.1542,2.7589,1.4468,4.0709,0.3953,0.1044,0.1193,0.015,UP Naik
+Warhammer_III,Strategy,22,22_well_wh2_feel_tww2,"well(22.1%), wh2(21.2%), feel(16.8%), tww2(11.5%), tww(8.0%), tww3(8.0%), tw2(6.",113,6,0.0162,3.4614,2.625,3.4614,2.1541,4.7688,-0.8364,0.0561,0.0426,-0.0136,DOWN Turun
+Warhammer_III,Strategy,3,3_fix_break_game break,"fix(46.4%), break(37.8%), game break(9.8%)",336,9,0.0243,2.5333,2.0,2.5333,1.0452,4.0215,-0.5333,0.0616,0.0486,-0.013,DOWN Turun
+Warhammer_III,Strategy,9,9_unit_siege_bad_map,"unit(50.2%), siege(43.0%), bad(29.0%), map(26.1%), enemy(23.2%)",207,5,0.0135,2.1122,1.375,2.1122,0.9489,3.2755,-0.7372,0.0285,0.0186,-0.01,DOWN Turun
+Warhammer_III,Strategy,4,4_game_fun_play_friend,"game(70.2%), fun(33.8%), play(31.7%), friend(11.4%), love(11.4%), great game(9.5",325,16,0.0432,4.1534,4.3583,4.1534,3.4934,4.8133,0.205,0.1796,0.1885,0.0089,UP Naik
+Warhammer_III,Strategy,16,16_faction_different_lot_different faction,"faction(89.4%), different(23.2%), lot(16.2%), different faction(11.3%), faction ",142,4,0.0108,4.0725,3.25,4.0725,3.0593,5.0858,-0.8225,0.044,0.0351,-0.0089,DOWN Turun
+Warhammer_III,Strategy,24,Topic_24,,93,7,0.0189,3.0305,2.5833,3.0305,1.2296,4.8313,-0.4472,0.0573,0.0489,-0.0085,DOWN Turun
+Warhammer_III,Strategy,33,Topic_33,,53,6,0.0162,3.129,3.5833,3.129,1.4298,4.8283,0.4543,0.0507,0.0581,0.0074,UP Naik
+Warhammer_III,Strategy,8,Topic_8,,230,6,0.0162,3.2968,3.75,3.2968,1.401,5.1925,0.4532,0.0535,0.0608,0.0073,UP Naik
+Warhammer_III,Strategy,18,18_like,like(29.3%),123,6,0.0162,4.3036,4.75,4.3036,3.1795,5.4277,0.4464,0.0698,0.077,0.0072,UP Naik
+Warhammer_III,Strategy,10,10_strategy_strategy game_battle_army,"strategy(45.5%), strategy game(35.0%), battle(22.0%), army(19.5%), good strategy",200,11,0.0297,4.5046,4.2708,4.5046,3.899,5.1101,-0.2337,0.1339,0.127,-0.0069,DOWN Turun
+Warhammer_III,Strategy,26,Topic_26,,75,5,0.0135,3.1167,3.625,3.1167,1.4044,4.829,0.5083,0.0421,0.049,0.0069,UP Naik
+Warhammer_III,Strategy,5,5_crash_game crash_try_load,"crash(71.5%), game crash(19.2%), try(16.9%), load(16.5%), turn(16.2%), keep cras",260,9,0.0243,1.8546,2.125,1.8546,0.9213,2.7879,0.2704,0.0451,0.0517,0.0066,UP Naik
+Warhammer_III,Strategy,13,Topic_13,,174,4,0.0108,2.5217,2.0,2.5217,0.9214,4.122,-0.5217,0.0273,0.0216,-0.0056,DOWN Turun
+Warhammer_III,Strategy,1,Topic_1,,582,6,0.0162,2.4622,2.125,2.4622,1.3375,3.5869,-0.3372,0.0399,0.0345,-0.0055,DOWN Turun
+Warhammer_III,Strategy,25,Topic_25,,78,7,0.0189,1.8405,2.125,1.8405,0.5288,3.1522,0.2845,0.0348,0.0402,0.0054,UP Naik
+Warhammer_III,Strategy,15,15_mod_update_modding_game mod,"mod(85.1%), update(18.9%), modding(11.5%), game mod(8.1%), rollback(5.4%), mod g",148,7,0.0189,3.6191,3.875,3.6191,2.4156,4.8226,0.2559,0.0685,0.0733,0.0048,UP Naik
+Warhammer_III,Strategy,34,Topic_34,,50,4,0.0108,1.6573,1.25,1.6573,0.344,2.9706,-0.4073,0.0179,0.0135,-0.0044,DOWN Turun
+Warhammer_III,Strategy,17,17_dlcs_sale_price_base,"dlcs(95.6%), sale(20.7%), price(15.6%), base(14.1%), worth(14.1%), base game(12.",135,13,0.0351,3.2344,3.35,3.2344,1.9295,4.5393,0.1156,0.1136,0.1177,0.0041,UP Naik
+Warhammer_III,Strategy,21,21_hour_time_hour game_day,"hour(80.5%), time(19.5%), hour game(11.5%), day(10.6%), game time(6.2%), play ho",113,7,0.0189,3.4793,3.6667,3.4793,2.0423,4.9163,0.1873,0.0658,0.0694,0.0035,UP Naik
+Warhammer_III,Strategy,30,Topic_30,,69,4,0.0108,2.2277,2.5,2.2277,0.5014,3.954,0.2723,0.0241,0.027,0.0029,UP Naik
+Warhammer_III,Strategy,29,Topic_29,,70,4,0.0108,4.0414,4.25,4.0414,2.9775,5.1053,0.2086,0.0437,0.0459,0.0023,UP Naik
+Warhammer_III,Strategy,2,2_warhammer_fantasy_fan_warhammer fantasy,"warhammer(95.0%), fantasy(21.3%), fan(15.1%), warhammer fantasy(14.6%)",417,14,0.0378,4.2577,4.3125,4.2577,3.683,4.8324,0.0548,0.1611,0.1632,0.0021,UP Naik
+Warhammer_III,Strategy,11,11_creative_creative assembly_assembly_sega,"creative(81.0%), creative assembly(79.0%), assembly(79.0%), sega(19.5%), care(19",195,4,0.0108,2.4257,2.25,2.4257,0.7185,4.133,-0.1757,0.0262,0.0243,-0.0019,DOWN Turun
+Warhammer_III,Strategy,32,Topic_32,,65,4,0.0108,1.9103,1.75,1.9103,0.9044,2.9161,-0.1603,0.0207,0.0189,-0.0017,DOWN Turun
+Warhammer_III,Strategy,20,20_war warhammer_iii_warhammer iii,"war warhammer(57.3%), iii(48.7%), warhammer iii(45.3%)",117,4,0.0108,3.8504,4.0,3.8504,2.8409,4.8599,0.1496,0.0416,0.0432,0.0016,UP Naik
+Warhammer_III,Strategy,12,Topic_12,,178,9,0.0243,2.5275,2.5625,2.5275,1.0729,3.982,0.035,0.0615,0.0623,0.0009,UP Naik
