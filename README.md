@@ -18,12 +18,27 @@ regenerates the derived data from public Steam endpoints.
 - **Review collection window:** March 2025 – March 2026 (twelve months), reviews tagged
   as **English** by the Steam review API. ~1.18M raw reviews collected; a balanced
   working corpus of **150,000 reviews** (10,000 per title) was analysed.
-- **Pipeline:** BERT sentiment → BERTopic topic modeling → weekly **User Perception Score
-  (UPS)** = mean sentiment of non-outlier reviews per ISO week.
+- **Pipeline:** BERT sentiment → weekly **User Perception Score (UPS)** = ordinary mean
+  BERT sentiment over **all** reviews per ISO week. BERTopic is used **only** for the
+  retrospective per-topic attribution, so the forecast target is independent of topic
+  clustering and free of temporal leakage.
 - **Forecast (primary method):** Moving-Average Expanding-Window (MA-EW), 4-week horizon,
   5 rolling folds. Baselines: damped Linear Regression and Naïve.
-- **Headline result:** mean MAE (MA-EW) = **0.1469**, vs Naïve 0.1680 and LR 0.1697.
+- **Headline result (leakage-free target):** mean MAE (MA-EW) = **0.1276**, vs Naïve 0.1526
+  and LR 0.1541 (reductions of 16.38% and 17.19%; MA-EW wins on 13/15 titles; Wilcoxon
+  p = 0.018 / 0.012, significant after Holm correction).
+- **Validation:** polar agreement 86.76% on the working sample, **86.30% recomputed on the
+  minimally filtered corpus** (BERT re-run on all conflict-removed reviews); UPS vs Steam
+  positive-vote proportion **Spearman ρ = 0.97**; inter-annotator **Cohen's κ = 0.749**.
 - **Reproducibility:** global random seed = **42**.
+
+> **Round-3 revision note.** UPS is now the leakage-free weekly mean over all reviews (the
+> BERTopic outlier exclusion was removed from the score). Regenerate the target and forecast
+> with `code/forecast/build_leakfree_target_and_forecast.py`; re-run the agreement/sensitivity
+> checks with the scripts in `code/validation/`. Derived leakage-free series live in
+> `data/weekly_ups/…_weekly_ups_leakfree.csv`, evaluation in
+> `data/evaluation/all_games_evaluation_leakfree.csv`, and the BERT re-run on removed reviews
+> in `data/validation/conflict_removed_bert.csv`.
 
 ### The 15 titles (Steam App IDs)
 

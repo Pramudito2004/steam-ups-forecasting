@@ -1,0 +1,16 @@
+game,genre,outlier%,weeks,MA_leaky,MA_official,MA_clean,Naive_clean,LR_clean,val_ok
+Cyberpunk_2077,Action_Adventure,34.3,53,0.1224,0.1224,0.1175,0.1326,0.133,True
+GTA_V,Action_Adventure,24.3,53,0.1223,0.1223,0.1097,0.1768,0.177,True
+RDR2,Action_Adventure,27.8,53,0.1209,0.1209,0.1071,0.1274,0.1272,True
+apex,FPS,34.6,53,0.1772,0.1772,0.1435,0.1925,0.1988,True
+cs2,FPS,0.0,53,0.1878,0.1878,0.1878,0.1334,0.1361,True
+pubg,FPS,28.9,53,0.2012,0.2012,0.1365,0.1855,0.1857,True
+BG3,RPG,28.3,53,0.1763,0.1763,0.1407,0.1159,0.1163,True
+Elden_Ring,RPG,34.8,53,0.1293,0.1293,0.0997,0.1401,0.1407,True
+Witcher_3,RPG,25.6,53,0.0969,0.0969,0.0814,0.0903,0.09,True
+Euro_Truck_Simulator_2,Simulation,30.8,72,0.1472,0.1472,0.1287,0.1812,0.181,True
+Stardew_Valley,Simulation,8.2,53,0.0699,0.0699,0.0707,0.0734,0.0731,True
+Terraria,Simulation,25.2,49,0.0964,0.0964,0.0856,0.1176,0.1192,True
+Civ_VI,Strategy,38.8,162,0.2146,0.2146,0.2104,0.2847,0.2848,True
+Dota2,Strategy,38.8,53,0.1833,0.1834,0.1539,0.1616,0.1621,True
+Warhammer_III,Strategy,30.8,53,0.1574,0.1574,0.1403,0.1754,0.1858,True
